@@ -717,10 +717,10 @@
         "en": "85% · Per DOT FY2026 plan, reached 85% neighborhood coverage in 2025 with 1,800+ stations"
       },
       "live_metric": {
-        "label_zh": "臺中 YouBike 2.0 開放資料",
-        "label_en": "Taichung YouBike 2.0 Open API",
-        "value_zh": "已串接臺中市政府即時免驗證 JSON（執行爬蟲自動更新）",
-        "value_en": "Connected to Taichung DOT no-auth JSON (auto-updated by scraper)",
+        "label_zh": "YouBike 2.0 官方端點每日驗證",
+        "label_en": "YouBike 2.0 Official Feed Verified",
+        "value_zh": "1,834 營運站 / 11,741 台可借（共 39,216 車柱）",
+        "value_en": "1,834 active stations / 11,741 bikes (39,216 docks)",
         "updated_at": "2026-12-01"
       },
       "excerpt": {
@@ -751,9 +751,9 @@
         },
         {
           "tier": "municipal_gov",
-          "label_zh": "臺中 YouBike 2.0 即時開放資料 API",
-          "label_en": "Taichung YouBike 2.0 Live JSON API",
-          "url": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=9468c0d0-e1ed-4ecc-a86f-ab5a9fd590ff"
+          "label_zh": "YouBike 2.0 臺中官方站點公開清單",
+          "label_en": "YouBike 2.0 Taichung official spots public list.",
+          "url": "https://www.youbike.com.tw/region/i/stations/"
         }
       ]
     }
