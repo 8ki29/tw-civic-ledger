@@ -21,8 +21,8 @@
     "party": "DPP"
   },
   "fiscal_highlight": {
-    "zh": "政黨輪替 · 2022–26 地方社宅 +3,284 戶（#2），但地方規劃儲備歸零",
-    "en": "Party Flip · Local Housing +3,284 (#2), but Local Pipeline Left = 0"
+    "zh": "政黨輪替 · 地方社宅 +3,284 戶（#2）但儲備歸零；巨蛋修正預算至 99.98 億",
+    "en": "Party Flip · Local Housing +3,284 (#2) w/ 0 Pipeline; Arena Revised to NT$9.998B"
   },
   "term1": [
     {
@@ -43,23 +43,59 @@
         "zh": "10,716 / 10,000 戶（107.2% 達標 · 地方 +3,284 #2 · 但規劃儲備 0）",
         "en": "10,716 / 10,000 local (107.2% · +3,284 #2 · Local pipeline left: 0)"
       },
+      "live_metric": {
+        "label_zh": "內政部 2026/09 統計",
+        "label_en": "MOI Sept 2026 Data",
+        "value_zh": "全市總計 18,294 戶（地方規劃儲備 0 戶）",
+        "value_en": "18,294 total (Local pipeline: 0 left)",
+        "updated_at": "2026-09-30"
+      },
       "excerpt": {
-        "zh": "任內推動臺中好宅累計完工與興建達 1 萬戶目標。",
-        "en": "Reach 10,000 municipal social housing units completed or under construction."
+        "zh": "任內推動臺中好宅累計完工與興建達 1 萬戶目標，並結合共好社福空間與青年育兒加分機制。",
+        "en": "Reach 10,000 municipal social housing units completed or under construction with integrated community care."
       },
       "budget": {
         "estimated_display": null,
         "actual_display": null,
         "exec_rate_pct": null,
         "na_reason": {
-          "zh": "由臺中市住宅基金分年編列執行，無單一總預算上限。",
-          "en": "Executed via Taichung Housing Fund across multiple fiscal years."
+          "zh": "由臺中市住宅基金分年分案編列執行，無單一總預算上限。",
+          "en": "Executed via Taichung Housing Fund across multiple fiscal years; no single cap."
         }
       },
+      "relay_timeline": [
+        {
+          "mayor_zh": "林佳龍",
+          "mayor_en": "Lin",
+          "party": "DPP",
+          "role_zh": "8 年 1 萬戶政策起跑與首批動工",
+          "role_en": "Policy Launch & First Sites",
+          "is_current": false,
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "mayor_zh": "盧秀燕",
+          "mayor_en": "Lu",
+          "party": "KMT",
+          "role_zh": "地方突破萬戶達標・規劃儲備歸零",
+          "role_en": "10K Target Met · Pipeline Hit 0",
+          "is_current": true,
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "mayor_zh": "何欣純",
+          "mayor_en": "Ho",
+          "party": "DPP",
+          "role_zh": "下屆接棒重啟選址補案",
+          "role_en": "Next Term Re-Siting",
+          "is_current": false,
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        }
+      ],
       "pro_con": {
-        "pro_zh": "地方自建突破 10,716 戶達標且淨增 +3,284 戶居六都第二。",
+        "pro_zh": "地方自建突破 10,716 戶達標且淨增 +3,284 戶居六都第二，社宅融入托嬰與社區共好服務獲住戶肯定。",
         "pro_en": "Surpassed 10,000 municipal units (10,716) with #2 local net growth (+3,284) among 6 cities.",
-        "con_zh": "截至 2026/09 地方規劃中案源降至 0 戶，且標售多筆抵費地遭民團質疑未優先留作社宅用地。",
+        "con_zh": "截至 2026/09 地方規劃中案源降至 0 戶，且任內大規模標售重劃區抵費地遭民團質疑未優先留作社宅基地。",
         "con_en": "Local planning pipeline dropped to 0 by Sept 2026; civic groups criticized city land auctions instead of reserving sites."
       },
       "sources": [
@@ -68,6 +104,12 @@
           "label_zh": "內政部社宅統計平台",
           "label_en": "MOI Housing Portal",
           "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺中市住宅發展工程處",
+          "label_en": "Taichung Housing Office",
+          "url": "https://thd.taichung.gov.tw/"
         },
         {
           "tier": "ngo_media",
@@ -93,20 +135,20 @@
         "en": "Taichung MRT Blue Line Approval & Groundbreaking"
       },
       "metric_summary": {
-        "zh": "50% · 2024 獲政院核定、2025 動工，主體工程移交下屆",
-        "en": "50% · Cabinet approved 2024, broke ground 2025; handed over to next term"
+        "zh": "50% · 2024 獲政院核定、2025 動工並成立捷運工程局，主體工程移交下屆",
+        "en": "50% · Cabinet approved 2024, broke ground 2025; main build handed to next term"
       },
       "excerpt": {
-        "zh": "爭取中央核定臺中捷運藍線綜合規劃並啟動動工，串聯臺中港至市區。",
-        "en": "Secure Cabinet approval and begin construction on Taichung MRT Blue Line."
+        "zh": "爭取中央核定臺中捷運藍線綜合規劃並啟動動工，串聯臺中港、沙鹿至市區並銜接綠線。",
+        "en": "Secure Cabinet approval and begin construction on Taichung MRT Blue Line from Taichung Port to downtown."
       },
       "budget": {
         "estimated_display": "NT$ 1,615.14 億（總核定）",
-        "actual_display": "前期動工中",
+        "actual_display": "前期工程執行中",
         "exec_rate_pct": null,
         "na_reason": {
-          "zh": "屬 10 年期跨屆重大工程，將於每年度決算逐期記錄執行率。",
-          "en": "10-year cross-term megaproject; execution tracked per annual final account."
+          "zh": "屬 10 年期跨屆重大軌道工程，待各年度決算公告後逐期記錄執行率。",
+          "en": "10-year cross-term megaproject; execution tracked per annual audited account."
         }
       },
       "relay_timeline": [
@@ -114,8 +156,8 @@
           "mayor_zh": "胡志強",
           "mayor_en": "Hu",
           "party": "KMT",
-          "role_zh": "可行性研究",
-          "role_en": "Feasibility",
+          "role_zh": "可行性研究啟動",
+          "role_en": "Feasibility Study",
           "is_current": false,
           "url": "https://www.taichung.gov.tw/"
         },
@@ -132,8 +174,8 @@
           "mayor_zh": "盧秀燕",
           "mayor_en": "Lu",
           "party": "KMT",
-          "role_zh": "綜規核定與動工",
-          "role_en": "Approved & Started",
+          "role_zh": "綜規核定與實質動工",
+          "role_en": "Approved & Groundbreaking",
           "is_current": true,
           "url": "https://www.taichung.gov.tw/"
         },
@@ -141,17 +183,17 @@
           "mayor_zh": "何欣純",
           "mayor_en": "Ho",
           "party": "DPP",
-          "role_zh": "下屆接棒推進",
-          "role_en": "Next Term Build",
+          "role_zh": "下屆接棒主體施工",
+          "role_en": "Next Term Main Build",
           "is_current": false,
           "url": "https://www.taichung.gov.tw/"
         }
       ],
       "pro_con": {
-        "pro_zh": "歷經多年拉鋸終於獲得行政院核定並實質動工，正式成立捷運工程局推進路網。",
+        "pro_zh": "歷經多年拉鋸終於獲得行政院核定並實質動工，正式成立捷運工程局專責推進路網。",
         "pro_en": "Secured Cabinet approval and broke ground after years of deadlock, establishing a dedicated MRT bureau.",
-        "con_zh": "路線與設站變更曾引發土地利益與經費暴增逾 600 億元的朝野攻防。",
-        "con_en": "Route/station revisions sparked partisan disputes over land interests and >NT$60B cost escalation."
+        "con_zh": "路線與設站調整曾引發土地開發利益與總經費暴增逾 600 億元的朝野攻防，未來施工期臺灣大道交通陣痛大。",
+        "con_en": "Route/station revisions sparked disputes over land interests and >NT$60B cost escalation, plus heavy future traffic impacts."
       },
       "sources": [
         {
@@ -162,9 +204,397 @@
         },
         {
           "tier": "municipal_gov",
-          "label_zh": "臺中市捷運工程局專區",
-          "label_en": "Taichung MRT Bureau",
+          "label_zh": "臺中市政府捷運工程公開資訊",
+          "label_en": "Taichung MRT Info",
           "url": "https://www.taichung.gov.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TXG-03",
+      "category": "economy",
+      "quantifiable": true,
+      "progress_pct": 50.0,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 重大場館建設承諾",
+        "en": "2022 Flagship Venue Pledge"
+      },
+      "title": {
+        "zh": "臺中巨蛋（北屯 14 期）興建工程推動",
+        "en": "Taichung Arena (Beitun 14th Zone) Construction"
+      },
+      "metric_summary": {
+        "zh": "50% · 歷經 8 次流標後追加預算至 99.98 億，2024/03 動工朝 2030 完工推進",
+        "en": "50% · After 8 failed bids, budget raised to NT$9.998B; broke ground Mar 2024"
+      },
+      "excerpt": {
+        "zh": "由隈研吾團隊設計，於北屯區興建可容納 15,500 席之主副室內體育館，補足中部大型室內演藝與賽事場館缺口。",
+        "en": "Build a Kengo Kuma-designed 15,500-seat indoor arena in Beitun for major sports and concerts."
+      },
+      "budget": {
+        "estimated_display": "NT$ 65 億（原編）",
+        "actual_display": "NT$ 99.98 億（修正總預算）",
+        "exec_rate_pct": 153.8,
+        "na_reason": null
+      },
+      "relay_timeline": [
+        {
+          "mayor_zh": "胡志強",
+          "mayor_en": "Hu",
+          "party": "KMT",
+          "role_zh": "最初提出構想與選址",
+          "role_en": "Initial Proposal",
+          "is_current": false,
+          "url": "https://www.taichung.gov.tw/"
+        },
+        {
+          "mayor_zh": "林佳龍",
+          "mayor_en": "Lin",
+          "party": "DPP",
+          "role_zh": "變更選址評估",
+          "role_en": "Site Re-evaluation",
+          "is_current": false,
+          "url": "https://www.taichung.gov.tw/"
+        },
+        {
+          "mayor_zh": "盧秀燕",
+          "mayor_en": "Lu",
+          "party": "KMT",
+          "role_zh": "重回 14 期・修正預算並動工",
+          "role_en": "Revised Budget & Groundbreaking",
+          "is_current": true,
+          "url": "https://www.taichung.gov.tw/"
+        },
+        {
+          "mayor_zh": "何欣純",
+          "mayor_en": "Ho",
+          "party": "DPP",
+          "role_zh": "下屆接棒完工與招商營運",
+          "role_en": "Next Term Completion & Ops",
+          "is_current": false,
+          "url": "https://www.taichung.gov.tw/"
+        }
+      ],
+      "pro_con": {
+        "pro_zh": "克服多年選址反覆與營建市場缺工困境，終於順利決標動工，補齊中臺灣萬人級室內場館。",
+        "pro_en": "Overcame years of site changes and bid failures to break ground on central Taiwan's major indoor arena.",
+        "con_zh": "因歷經 8 次流標與物價上漲，總經費由 65 億飆升至近百億（修正幅度達 153.8% 紅燈警示），且非棒球場規格亦曾引發定位討論。",
+        "con_en": "8 failed bids and inflation drove budget from NT$6.5B to NT$9.998B (153.8% red alert); non-baseball seating also drew debate."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部臺中市決算審核報告",
+          "label_en": "National Audit Office Taichung Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "central_audit",
+          "label_zh": "政府電子採購網決標資料",
+          "label_en": "Gov e-Procurement Awards",
+          "url": "https://web.pcc.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺中市建設局重大工程專區",
+          "label_en": "Taichung Construction Bureau",
+          "url": "https://www.construction.taichung.gov.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TXG-04",
+      "category": "economy",
+      "quantifiable": true,
+      "progress_pct": 85.0,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 水湳經貿園區雙核心建設",
+        "en": "2022 Shuinan Flagship Projects"
+      },
+      "title": {
+        "zh": "水湳「臺中綠美圖」與「臺中國際會展中心」興建啟用",
+        "en": "Shuinan Taichung Green Museumbrary & Convention Center"
+      },
+      "metric_summary": {
+        "zh": "85% · 主體建築完工並推進裝修營運整備（精確決算待補查最新審計年報）",
+        "en": "85% · Main structures completed & advancing toward operations (exact audit figures pending)"
+      },
+      "excerpt": {
+        "zh": "於水湳經貿園區打造結合美術館與圖書館之「臺中綠美圖」（SANAA 設計），並同步推進一期臺中國際會展中心。",
+        "en": "Deliver the SANAA-designed Green Museumbrary (art museum + library) and Phase-1 International Convention Center in Shuinan."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "涵蓋綠美圖與國際會展中心兩案跨多年度追加預算，待補查 FY2025/2026 審計部合併決算數字。",
+          "en": "Covers two multi-year projects with revised budgets; awaiting exact FY25/26 audited final figures."
+        }
+      },
+      "relay_timeline": [
+        {
+          "mayor_zh": "胡志強",
+          "mayor_en": "Hu",
+          "party": "KMT",
+          "role_zh": "水湳開發定位與競圖",
+          "role_en": "Shuinan Masterplan & Design",
+          "is_current": false,
+          "url": "https://www.taichung.gov.tw/"
+        },
+        {
+          "mayor_zh": "林佳龍",
+          "mayor_en": "Lin",
+          "party": "DPP",
+          "role_zh": "規劃設計定案與發包籌備",
+          "role_en": "Design Finalization",
+          "is_current": false,
+          "url": "https://www.taichung.gov.tw/"
+        },
+        {
+          "mayor_zh": "盧秀燕",
+          "mayor_en": "Lu",
+          "party": "KMT",
+          "role_zh": "主體動工興建與啟用籌備",
+          "role_en": "Construction & Opening Prep",
+          "is_current": true,
+          "url": "https://www.taichung.gov.tw/"
+        }
+      ],
+      "pro_con": {
+        "pro_zh": "完成具國際建築指標意義的綠美圖主體與中部大型會展場館，帶動水湳園區與精密機械展會經濟。",
+        "pro_en": "Delivered landmark SANAA architecture and central Taiwan's major exhibition hall for industry trade shows.",
+        "con_zh": "兩案均受疫情與營建成本飆漲影響經歷工期展延與經費追加，會展中心二期（西側）仍須與中央持續協調推進。",
+        "con_en": "Both faced pandemic/inflation delays and budget revisions; Phase 2 (West) still requires central-local coordination."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部臺中市決算審核報告",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺中市建設局水湳建設公開資訊",
+          "label_en": "Taichung Construction Bureau",
+          "url": "https://www.construction.taichung.gov.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TXG-05",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 市民交通福利延續承諾",
+        "en": "2022 Transit Subsidy Pledge"
+      },
+      "title": {
+        "zh": "市民限定「雙十公車」（前 10 公里免費、上限 10 元）持續實施",
+        "en": "Resident 'Double-10 Bus' (First 10km Free, NT$10 Cap)"
+      },
+      "metric_summary": {
+        "zh": "100% · 全任期穩定實施並整合市民限定綁卡與臺中通勤月票",
+        "en": "100% · Active throughout term alongside resident card & regional TPASS"
+      },
+      "excerpt": {
+        "zh": "維持臺中市民綁定交通卡享市區公車前 10 公里免費、超過最多僅收 10 元優惠，減輕通學與長距離通勤負擔。",
+        "en": "Maintain first-10km free and NT$10 max fare for registered Taichung residents riding city buses."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "屬交通局每年常態性公車虧損與票價補貼預算，待補查 FY2024/2025 審計部年度決算明細。",
+          "en": "Recurring annual transit subsidy line; awaiting exact FY24/25 audited figures."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "長距離往返山海屯與市區的學生與通勤族大幅省下交通費，為市民滿意度極高之有感政策。",
+        "pro_en": "Deeply cuts transit costs for students and outer-district commuters, maintaining high resident approval.",
+        "con_zh": "每年動支數十億元補貼但部分公車業者仍面臨駕駛荒、脫班與行車安全爭議，議會要求將補貼與評鑑服務品質更嚴格掛鉤。",
+        "con_en": "Costs billions annually while driver shortages, missed trips, and bus safety incidents persist; council demands stricter performance ties."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部臺中市決算審核報告",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺中市政府交通局雙十公車專區",
+          "label_en": "Taichung DOT Bus Info",
+          "url": "https://www.traffic.taichung.gov.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TXG-06",
+      "category": "welfare",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 育兒社福政見",
+        "en": "2022 Family & Childcare Pledge"
+      },
+      "title": {
+        "zh": "「公托倍倍增」與生育津貼加碼至每胎 2 萬元",
+        "en": "Expand Public Daycare Centers & NT$20,000 Birth Grant"
+      },
+      "metric_summary": {
+        "zh": "100% · 生育津貼維持每胎 2 萬元、公托據點較 2018 年倍數擴增（最新家數待爬蟲同步）",
+        "en": "100% · NT$20K birth subsidy active; public daycare centers multiplied since 2018"
+      },
+      "excerpt": {
+        "zh": "維持臺中市生育津貼由 1 萬元倍增至 2 萬元，並持續利用公有空間與社宅擴增公設民營托嬰中心與親子館。",
+        "en": "Maintain doubled NT$20,000 birth grant and expand public infant care centers across public spaces and social housing."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "分列於社會局生育津貼與中央前瞻少子化托育補助，待補查 FY2025 決算執行率。",
+          "en": "Split across Social Affairs Bureau grants and central childcare subsidies; awaiting FY25 audited rate."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "公托家數由 2018 年的 5 處大幅擴張至數十處，且配合社宅與校舍餘裕空間設點，實質提升平價托育量能。",
+        "pro_en": "Expanded public daycares dramatically from 5 in 2018 to dozens, improving affordable childcare access.",
+        "con_zh": "北屯、南屯、西屯等新興人口成長區公托候補名單仍大排長龍，且 2 萬元生育津貼相較雙北仍偏低。",
+        "con_en": "Fast-growing districts (Beitun, Nantun, Xitun) still face long waitlists, and the NT$20K grant trails Taipei's NT$40K."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部臺中市決算審核報告",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺中市政府社會局托育資訊",
+          "label_en": "Taichung Social Affairs Bureau",
+          "url": "https://www.society.taichung.gov.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TXG-07",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 50.0,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 重大道路瓶頸打通",
+        "en": "2022 Key Arterial Road Pledge"
+      },
+      "title": {
+        "zh": "市政路延伸至臺中工業區開闢工程（分兩標推進）",
+        "en": "Shizheng Rd Extension to Taichung Industrial Park"
+      },
+      "metric_summary": {
+        "zh": "50% · 第一標（工業區一路至安和路）動工推進，第二標跨越國道與筏子溪難度高",
+        "en": "50% · Phase 1 advancing; Phase 2 crossing Freeway 1 & Fazi Creek underway"
+      },
+      "excerpt": {
+        "zh": "打通市政路往西延伸連接臺中工業區與中科方向，作為臺灣大道替代道路以紓解西屯尖峰壅塞。",
+        "en": "Extend Shizheng Rd westward to Taichung Industrial Park as a key relief corridor for Taiwan Blvd."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "含用地徵收與中央生活圈道路補助分年編列，待補查最新年度決算。",
+          "en": "Includes land acquisition and central road grants across multiple years; awaiting audited breakdown."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "解決卡關多年的用地取得難題並分標動工，完工後可望實質分流臺灣大道與中港交流道車潮。",
+        "pro_en": "Cleared longstanding land hurdles to start phased construction aimed at relieving Taiwan Blvd congestion.",
+        "con_zh": "土地徵收與工程總經費高昂，且第二標需跨越國道一號、高鐵與筏子溪，工期與交通維持挑戰大。",
+        "con_en": "High land/construction costs and complex crossings over Freeway 1, HSR, and Fazi Creek pose schedule risks."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "政府電子採購網標案查詢",
+          "label_en": "Gov e-Procurement Tenders",
+          "url": "https://web.pcc.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺中市建設局市政路延伸專區",
+          "label_en": "Taichung Construction Bureau",
+          "url": "https://www.construction.taichung.gov.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TXG-08",
+      "category": "env",
+      "quantifiable": false,
+      "progress_pct": null,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 藍天白雲行動計畫",
+        "en": "2022 Clean Air Action Plan"
+      },
+      "title": {
+        "zh": "臺中空氣品質改善與中火「以氣換煤」減煤監督",
+        "en": "Taichung Air Quality Improvement & Coal-to-Gas Oversight"
+      },
+      "metric_summary": {
+        "zh": "方向性願景 · 涉及中央能源政策與地方環保稽查雙軌權責，不計入量化 % 分母",
+        "en": "Directional Vision · Spans central energy policy & local inspection; excluded from % denominator"
+      },
+      "latest_update": {
+        "date": "2026/11",
+        "zh": "環境部測站長期 PM2.5 均值呈下降趨勢，但中火燃氣機組新增與燃煤除役時程仍為中央地方攻防焦點。",
+        "en": "MOENV long-term PM2.5 averages trended down, while coal-unit retirement vs new gas turbines remains contested.",
+        "url": "https://airtw.moenv.gov.tw/"
+      },
+      "excerpt": {
+        "zh": "推動藍天白雲行動計畫，監督臺中火力發電廠減煤並加強移動污染源與營建工地稽查。",
+        "en": "Monitor Taichung Power Plant coal reductions while curbing vehicle and construction emissions."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "跨中央台電能源轉型與地方空污基金常態業務，無單一可量化預算上限。",
+          "en": "Crosses central Taipower transition and local air fund operations; no single cap."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "環境部測站數據顯示臺中近年 PM2.5 年均濃度持續改善，且市府強力要求中火落實減煤與老舊鍋爐汰換。",
+        "pro_en": "MOENV monitoring shows long-term PM2.5 decline alongside strict municipal pressure on coal reduction.",
+        "con_zh": "環團與經濟部指出空品改善主因全臺減煤、氣候與中央「增氣減煤」政策，且市府堅持「先拆後建」反而被批評一度延宕燃氣機組上線時程。",
+        "con_en": "Critics & MOEA credit national coal cuts and note city hall's 'demolish-first' stance delayed cleaner gas turbines."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "環境部空氣品質監測網",
+          "label_en": "MOENV Air Quality Portal",
+          "url": "https://airtw.moenv.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺中市政府環保局空品資訊",
+          "label_en": "Taichung EPB Portal",
+          "url": "https://www.epb.taichung.gov.tw/"
         }
       ]
     }
@@ -222,9 +652,163 @@
           "url": "https://tfc-taiwan.org.tw/"
         }
       ]
+    },
+    {
+      "id": "TXG2-02",
+      "category": "housing",
+      "quantifiable": true,
+      "progress_pct": 0.0,
+      "status_stage": "day0",
+      "carry_over": true,
+      "source_ref": {
+        "zh": "跨屆延續 · 2026 就職追蹤",
+        "en": "Carry-Over · 2026 Tracking"
+      },
+      "title": {
+        "zh": "重啟臺中市地方社宅選址（補齊歸零之規劃儲備）",
+        "en": "Restart Municipal Social Housing Siting (Up from 0 Pipeline)"
+      },
+      "metric_summary": {
+        "zh": "0% (Day 0) · 2026/09 地方規劃儲備為 0 戶，新市府需盤點公有地重啟案源",
+        "en": "0% (Day 0) · Local planning pipeline stood at 0 in Sept 2026; new siting required"
+      },
+      "excerpt": {
+        "zh": "接手前任留下的 0 戶地方規劃儲備，新任市府須盤點重劃區抵費地或公有地重啟社宅規劃與發包。",
+        "en": "Inheriting a 0-unit local planning pipeline, the incoming administration must reserve municipal land for new builds."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "待 2026/12/25 就職後依 FY2027 住宅基金預算追蹤。",
+          "en": "Pending inauguration and FY2027 Taichung Housing Fund budget."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "提前將歸零缺口納入新任考核，避免社宅在既有工程完工後出現數年斷層。",
+        "pro_en": "Tracks the empty pipeline from Day 0 to prevent a multi-year housing supply cliff.",
+        "con_zh": "核心區多數抵費地先前已標售，新市府需面對土地取得成本攀升與營建人力吃緊挑戰。",
+        "con_en": "With prime readjustment plots previously auctioned, acquiring affordable sites and contractors will be tough."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅統計平台",
+          "label_en": "MOI Social Housing Portal",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        }
+      ]
+    },
+    {
+      "id": "TXG2-03",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 25.0,
+      "status_stage": "budgeted",
+      "carry_over": true,
+      "source_ref": {
+        "zh": "跨屆延續 · 重大軌道接棒",
+        "en": "Carry-Over · Rail Continuity"
+      },
+      "title": {
+        "zh": "捷運藍線主體施工接棒與橘線／綠線延伸審查推進",
+        "en": "MRT Blue Line Build Continuity & Orange / Green Ext. Review"
+      },
+      "metric_summary": {
+        "zh": "25% · 承接已動工之藍線標案，考核政黨輪替後工程進度與中央補助對接",
+        "en": "25% · Inherits active Blue Line tenders; tracks post-flip execution & central funding"
+      },
+      "excerpt": {
+        "zh": "確保政黨輪替後臺中捷運藍線土建機電標案如期推進不中斷，並加速機場捷運（橘線）與綠線延伸核定。",
+        "en": "Ensure uninterrupted Blue Line construction post-transition while advancing Airport Orange Line & Green Line extensions."
+      },
+      "budget": {
+        "estimated_display": "NT$ 1,615.14 億（藍線總核定）",
+        "actual_display": "待 2026/12/25 交接起算",
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "自 FY2027 起依新市府每年度資本決算追蹤執行率。",
+          "en": "Annual capital execution rate will be tracked starting FY2027."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "地方與中央同黨執政有望加速後續捷運路網綜合規劃審查與補助核撥。",
+        "pro_en": "Aligned central-local party governance may streamline approvals and funding for subsequent MRT lines.",
+        "con_zh": "藍線進入臺灣大道實質開挖期後，龐大交通黑暗期與經費控管將成為新市府最大考驗。",
+        "con_en": "Heavy excavation along Taiwan Blvd and cost control will heavily test the incoming administration."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "政府電子採購網標案",
+          "label_en": "Gov e-Procurement",
+          "url": "https://web.pcc.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺中市政府公開資訊",
+          "label_en": "Taichung City Portal",
+          "url": "https://www.taichung.gov.tw/"
+        }
+      ]
     }
   ],
-  "bonus": [],
+  "bonus": [
+    {
+      "id": "TXG-B01",
+      "category": "economy",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "is_bonus": true,
+      "source_ref": {
+        "zh": "年度指標消費振興專案",
+        "en": "Annual Consumption Campaign"
+      },
+      "title": {
+        "zh": "臺中購物節常態化辦理（發票登錄與現金抽獎）",
+        "en": "Annual Taichung Shopping Festival (Receipt Lottery)"
+      },
+      "metric_summary": {
+        "zh": "100% · 每年常態舉辦並成為全國指標地方促銷活動，但效益計算方式屢受議會檢討",
+        "en": "100% · Held annually with high logged spending; economic multiplier debated in council"
+      },
+      "excerpt": {
+        "zh": "透過臺中通 APP 登錄發票抽現金與豪宅，刺激在地商圈、夜市與旅宿消費。",
+        "en": "Stimulate local retail, night markets, and hospitality via Taichung Pass receipt lottery draws."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "逐年由經發局編列約數億元活動與獎金預算，待補查 FY2024/2025 審計部決算審核意見。",
+          "en": "Budgeted annually by EDB (~hundreds of millions NTD); awaiting exact FY24/25 audit notes."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "APP 登錄消費金額連年突破數百億元並導入區域加倍抽獎，成功提升商圈曝光與數位會員數。",
+        "pro_en": "Logged tens of billions in receipts annually and boosted digital membership and regional shop visibility.",
+        "con_zh": "在野議員與審計單位曾質疑登錄金額納入原就會發生的日常剛性消費（如繳費、買車買房）而高估外溢產值，且高額行銷與獎金支出排擠產業長期轉型資源。",
+        "con_en": "Opposition & auditors question counting baseline everyday/big-ticket spending as 'new stimulus' and flag heavy annual promo costs."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部臺中市決算審核報告",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺中市政府經發局專區",
+          "label_en": "Taichung EDB Portal",
+          "url": "https://www.economic.taichung.gov.tw/"
+        }
+      ]
+    }
+  ],
   "controversies": [
     {
       "id": "TXG-C01",
@@ -263,6 +847,46 @@
           "label_zh": "TFC 台灣事實查核中心",
           "label_en": "Taiwan FactCheck Center",
           "url": "https://tfc-taiwan.org.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TXG-C02",
+      "title": {
+        "zh": "臺中火力發電廠（中火）減煤、增氣與空品改善權責爭議",
+        "en": "Taichung Power Plant Coal Cuts, Gas Expansion & Jurisdiction"
+      },
+      "date_tag": "跨屆能源焦點",
+      "jurisdiction": {
+        "zh": "電廠發電調度、燃氣機組興建與國家供電安全屬中央【經濟部／台電】權責，環評由【環境部】審查；【臺中市政府環保局】依法具生煤使用許可核發、固定污染源稽查及都市設計審議權，但中央與地方對許可撤銷效力曾多次走上行政訴訟。",
+        "en": "Power dispatch & gas units fall under Central MOEA/Taipower and MOENV EIA; Taichung EPB holds coal-use permit and inspection powers, with past revocation disputes litigated in administrative courts."
+      },
+      "city_position": {
+        "zh": "盧秀燕市府主張守護中部健康必須堅持「增一氣拆一煤」，反對燃煤機組全數轉為備用導致總裝置容量膨脹，並強調市府強硬把關促使中火用煤量近年顯著下降。",
+        "en": "Lu's administration insists on 'build one gas, dismantle one coal' to protect public health and opposes keeping old coal units on standby."
+      },
+      "critic_position": {
+        "zh": "經濟部、台電與部分學者指出燃煤機組轉緊備係為因應國安與極端氣候供電備援（平時不運轉），且市府先前卡關都市設計審議一度延後潔淨燃氣機組上線時程。",
+        "en": "MOEA, Taipower, and energy analysts argue standby coal units serve emergency grid security without routine burning, and local review delays slowed cleaner gas replacements."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "環境部空氣品質監測網",
+          "label_en": "MOENV Air Quality Portal",
+          "url": "https://airtw.moenv.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺中市政府環保局空品專區",
+          "label_en": "Taichung EPB Portal",
+          "url": "https://www.epb.taichung.gov.tw/"
+        },
+        {
+          "tier": "ngo_media",
+          "label_zh": "中央社 CNA 中火報導檢索",
+          "label_en": "CNA Power Plant Coverage",
+          "url": "https://www.cna.com.tw/"
         }
       ]
     }

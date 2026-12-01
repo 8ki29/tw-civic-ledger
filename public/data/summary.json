@@ -1,7 +1,7 @@
 {
   "version": "2.2.0",
   "updated_at": "2026-12-01",
-  "exported_at": "2026-12-01T03:32:52Z",
+  "exported_at": "2026-12-01T18:39:29Z",
   "cities": [
     {
       "id": "tpe",
@@ -115,12 +115,12 @@
         "en": "Ho Hsin-chun",
         "party": "DPP"
       },
-      "term1_avg_pct": 75.0,
+      "term1_avg_pct": 76.4,
       "counts": {
-        "term1": 2,
-        "term2": 1,
-        "bonus": 0,
-        "controversies": 1
+        "term1": 8,
+        "term2": 3,
+        "bonus": 1,
+        "controversies": 2
       }
     },
     {
