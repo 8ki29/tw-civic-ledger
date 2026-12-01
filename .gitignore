@@ -1,0 +1,6 @@
+# 絕不把資料庫、環境金鑰與 Python 快取推上公開 Repo
+scraper/civic.db
+scraper/*.db-journal
+scraper/.env
+__pycache__/
+*.pyc

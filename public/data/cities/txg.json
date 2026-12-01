@@ -1,0 +1,270 @@
+{
+  "id": "txg",
+  "code": "TXG",
+  "name": {
+    "zh": "臺中市",
+    "en": "Taichung"
+  },
+  "short_mayor": {
+    "zh": "盧秀燕 → 何欣純（輪替）",
+    "en": "Lu → Ho (Flip)"
+  },
+  "transition_type": "flip",
+  "term1_mayor": {
+    "zh": "盧秀燕",
+    "en": "Lu Shiow-yen",
+    "party": "KMT"
+  },
+  "term2_mayor": {
+    "zh": "何欣純",
+    "en": "Ho Hsin-chun",
+    "party": "DPP"
+  },
+  "fiscal_highlight": {
+    "zh": "政黨輪替 · 2022–26 地方社宅 +3,284 戶（#2），但地方規劃儲備歸零",
+    "en": "Party Flip · Local Housing +3,284 (#2), but Local Pipeline Left = 0"
+  },
+  "term1": [
+    {
+      "id": "TXG-01",
+      "category": "housing",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 地方社宅 1 萬戶承諾",
+        "en": "2022 Local 10,000-Unit Pledge"
+      },
+      "title": {
+        "zh": "臺中好宅地方自建達 1 萬戶目標",
+        "en": "Taichung Municipal Social Housing 10,000-Unit Target"
+      },
+      "metric_summary": {
+        "zh": "10,716 / 10,000 戶（107.2% 達標 · 地方 +3,284 #2 · 但規劃儲備 0）",
+        "en": "10,716 / 10,000 local (107.2% · +3,284 #2 · Local pipeline left: 0)"
+      },
+      "excerpt": {
+        "zh": "任內推動臺中好宅累計完工與興建達 1 萬戶目標。",
+        "en": "Reach 10,000 municipal social housing units completed or under construction."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "由臺中市住宅基金分年編列執行，無單一總預算上限。",
+          "en": "Executed via Taichung Housing Fund across multiple fiscal years."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "地方自建突破 10,716 戶達標且淨增 +3,284 戶居六都第二。",
+        "pro_en": "Surpassed 10,000 municipal units (10,716) with #2 local net growth (+3,284) among 6 cities.",
+        "con_zh": "截至 2026/09 地方規劃中案源降至 0 戶，且標售多筆抵費地遭民團質疑未優先留作社宅用地。",
+        "con_en": "Local planning pipeline dropped to 0 by Sept 2026; civic groups criticized city land auctions instead of reserving sites."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅統計平台",
+          "label_en": "MOI Housing Portal",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "tier": "ngo_media",
+          "is_ngo": true,
+          "label_zh": "OURs 六都社宅對帳（NGO）",
+          "label_en": "OURs 6-City Audit (NGO)",
+          "url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+        }
+      ]
+    },
+    {
+      "id": "TXG-02",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 50.0,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 中選會公報 #2",
+        "en": "2022 CEC Bulletin #2"
+      },
+      "title": {
+        "zh": "臺中捷運藍線綜合規劃核定與實質動工",
+        "en": "Taichung MRT Blue Line Approval & Groundbreaking"
+      },
+      "metric_summary": {
+        "zh": "50% · 2024 獲政院核定、2025 動工，主體工程移交下屆",
+        "en": "50% · Cabinet approved 2024, broke ground 2025; handed over to next term"
+      },
+      "excerpt": {
+        "zh": "爭取中央核定臺中捷運藍線綜合規劃並啟動動工，串聯臺中港至市區。",
+        "en": "Secure Cabinet approval and begin construction on Taichung MRT Blue Line."
+      },
+      "budget": {
+        "estimated_display": "NT$ 1,615.14 億（總核定）",
+        "actual_display": "前期動工中",
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "屬 10 年期跨屆重大工程，將於每年度決算逐期記錄執行率。",
+          "en": "10-year cross-term megaproject; execution tracked per annual final account."
+        }
+      },
+      "relay_timeline": [
+        {
+          "mayor_zh": "胡志強",
+          "mayor_en": "Hu",
+          "party": "KMT",
+          "role_zh": "可行性研究",
+          "role_en": "Feasibility",
+          "is_current": false,
+          "url": "https://www.taichung.gov.tw/"
+        },
+        {
+          "mayor_zh": "林佳龍",
+          "mayor_en": "Lin",
+          "party": "DPP",
+          "role_zh": "可行性核定",
+          "role_en": "Feasibility Approved",
+          "is_current": false,
+          "url": "https://www.taichung.gov.tw/"
+        },
+        {
+          "mayor_zh": "盧秀燕",
+          "mayor_en": "Lu",
+          "party": "KMT",
+          "role_zh": "綜規核定與動工",
+          "role_en": "Approved & Started",
+          "is_current": true,
+          "url": "https://www.taichung.gov.tw/"
+        },
+        {
+          "mayor_zh": "何欣純",
+          "mayor_en": "Ho",
+          "party": "DPP",
+          "role_zh": "下屆接棒推進",
+          "role_en": "Next Term Build",
+          "is_current": false,
+          "url": "https://www.taichung.gov.tw/"
+        }
+      ],
+      "pro_con": {
+        "pro_zh": "歷經多年拉鋸終於獲得行政院核定並實質動工，正式成立捷運工程局推進路網。",
+        "pro_en": "Secured Cabinet approval and broke ground after years of deadlock, establishing a dedicated MRT bureau.",
+        "con_zh": "路線與設站變更曾引發土地利益與經費暴增逾 600 億元的朝野攻防。",
+        "con_en": "Route/station revisions sparked partisan disputes over land interests and >NT$60B cost escalation."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "政府電子採購網標案",
+          "label_en": "Gov e-Procurement",
+          "url": "https://web.pcc.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺中市捷運工程局專區",
+          "label_en": "Taichung MRT Bureau",
+          "url": "https://www.taichung.gov.tw/"
+        }
+      ]
+    }
+  ],
+  "term2": [
+    {
+      "id": "TXG2-01",
+      "category": "welfare",
+      "quantifiable": true,
+      "progress_pct": 0.0,
+      "status_stage": "day0",
+      "carry_over": false,
+      "source_ref": {
+        "zh": "2026 競選政見 · 12/25 就職起算",
+        "en": "2026 Pledge · Starts Dec 25"
+      },
+      "title": {
+        "zh": "臺中市普發現金政策（待上任財政清查後提追加預算）",
+        "en": "Taichung Universal Cash Handout (Pending Post-Inauguration Fiscal Audit)"
+      },
+      "metric_summary": {
+        "zh": "0% (Day 0) · 尚未就職（12/25 上任），待盤點財政賸餘與確定金額",
+        "en": "0% (Day 0) · Inauguration Dec 25; amount pending city treasury audit & council bill"
+      },
+      "excerpt": {
+        "zh": "競選主打「市長換欣普發現金」；當選後表示上任將清查市庫盈餘並於首次議會提追加預算，具體金額依財政試算決定。",
+        "en": "Campaigned on universal cash handout; post-election stated she will audit city surplus and submit a supplementary bill in first council session."
+      },
+      "budget": {
+        "estimated_display": "金額待財政盤點",
+        "actual_display": "NT$ 0（尚未就職）",
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "新任市長 2026/12/25 方就職，且發放金額與議會預算尚未定案。",
+          "en": "Mayor-Elect takes office Dec 25, 2026; exact payout amount & council approval pending."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "支持者主張若市庫有實質超徵或賣地盈餘，應還稅於民紓解物價壓力。",
+        "pro_en": "Supporters argue genuine fiscal surpluses should be returned directly to residents.",
+        "con_zh": "獨立預算試算指出若依議會黨團原喊之 5 萬元發放（約 286 萬人）將耗資 1,433 億元（約占全市年預算 80%），財政可行性高度受質疑。",
+        "con_en": "Independent budget math shows NT$50k × 2.86M residents = NT$143.3B (~80% of annual city spending), raising severe feasibility doubts."
+      },
+      "sources": [
+        {
+          "tier": "ngo_media",
+          "label_zh": "中央社 CNA 選後回應報導",
+          "label_en": "CNA Post-Election Coverage",
+          "url": "https://www.cna.com.tw/"
+        },
+        {
+          "tier": "factcheck",
+          "label_zh": "TFC 台灣事實查核中心",
+          "label_en": "Taiwan FactCheck Center",
+          "url": "https://tfc-taiwan.org.tw/"
+        }
+      ]
+    }
+  ],
+  "bonus": [],
+  "controversies": [
+    {
+      "id": "TXG-C01",
+      "title": {
+        "zh": "臺中「普發現金 5 萬」提案歸屬與 1,433 億財政試算爭議",
+        "en": "Taichung 'NT$50,000 Cash' Attribution & NT$143.3B Budget Math"
+      },
+      "date_tag": "2026/11 選後熱議",
+      "jurisdiction": {
+        "zh": "普發現金須由【市政府】提出追加預算案並經【臺中市議會】三讀通過方能動支；新任市長須於 2026/12/25 就職後才具備行政預算編列權。",
+        "en": "Cash payouts require a supplementary budget proposed by City Hall and passed by City Council; executive authority starts Dec 25, 2026."
+      },
+      "city_position": {
+        "zh": "當選人何欣純團隊強調，2025/07 最初係由臺中市議會民進黨團據土地與稅收估算提出「普發 5 萬」，其本人 2026 競選主軸為「市長換欣普發現金」，11/29 當選回應表示將清查市庫盈餘後於首次議會提追加預算，金額依實際財政能力訂定。",
+        "en": "Mayor-Elect Ho's camp notes 'NT$50,000' was first proposed by DPP city councilors in July 2025, while her campaign pledged universal cash contingent on a treasury audit and council supplementary budget."
+      },
+      "critic_position": {
+        "zh": "在野陣營與政論粉專（如政知局圖卡）質疑何欣純 2025/10 曾表態支持推動普發 5 萬，選後隔日即改口「金額不確定」屬選前開空頭支票；此外預算分析指出 5 萬×286 萬人需 1,433 億元，而原稱 1,700 億估算混入了專款專用的區段徵收／重劃基金而非可自由動支現金。",
+        "en": "Opponents and partisan pages point to Ho's Oct 2025 remarks backing the NT$50k push and call 'amount uncertain' an immediate walk-back; fiscal analysts note NT$50k costs NT$143.3B and the earlier NT$170B figure mixed restricted land funds."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部臺中市決算審核報告",
+          "label_en": "National Audit Office Taichung Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "ngo_media",
+          "label_zh": "中央社 CNA 相關報導檢索",
+          "label_en": "CNA Coverage",
+          "url": "https://www.cna.com.tw/"
+        },
+        {
+          "tier": "factcheck",
+          "label_zh": "TFC 台灣事實查核中心",
+          "label_en": "Taiwan FactCheck Center",
+          "url": "https://tfc-taiwan.org.tw/"
+        }
+      ]
+    }
+  ]
+}

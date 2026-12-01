@@ -1,0 +1,308 @@
+{
+  "id": "ntp",
+  "code": "NTP",
+  "name": {
+    "zh": "新北市",
+    "en": "New Taipei"
+  },
+  "short_mayor": {
+    "zh": "侯友宜 → 李四川",
+    "en": "Hou → Lee"
+  },
+  "transition_type": "succession",
+  "term1_mayor": {
+    "zh": "侯友宜",
+    "en": "Hou Yu-ih",
+    "party": "KMT"
+  },
+  "term2_mayor": {
+    "zh": "李四川",
+    "en": "Lee Shu-chuan",
+    "party": "KMT"
+  },
+  "fiscal_highlight": {
+    "zh": "地方社宅淨增 +9,577 戶居六都第一；留 9,040 戶規劃案源",
+    "en": "#1 Local Housing Added (+9,577); 9,040 Local Pipeline Left"
+  },
+  "term1": [
+    {
+      "id": "NTP-01",
+      "category": "housing",
+      "quantifiable": true,
+      "progress_pct": 89.3,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 施政目標 #1",
+        "en": "2022 Platform #1"
+      },
+      "title": {
+        "zh": "多元興辦社會住宅朝 4.5 萬戶目標推進",
+        "en": "Expand Social Housing Toward 45,000-Unit Target"
+      },
+      "metric_summary": {
+        "zh": "40,183 / 45,000 戶（地方淨增 +9,577 全國第一 · 中央 -3,839）",
+        "en": "40,183 / 45,000 units (Local +9,577 #1 · Central -3,839)"
+      },
+      "live_metric": {
+        "label_zh": "內政部 2026/09 統計",
+        "label_en": "MOI Sept 2026 Data",
+        "value_zh": "地方儲備 9,040 戶移交新任李四川團隊",
+        "value_en": "9,040 local planning units handed to Mayor-Elect Lee",
+        "updated_at": "2026-09-30"
+      },
+      "excerpt": {
+        "zh": "結合市地重劃、捷運聯開與容積獎勵回饋，推動新北社宅總量邁向 4.5 萬戶。",
+        "en": "Leverage land readjustment, MRT joint development, and FAR incentives toward 45,000 units."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "透過住宅基金與開發回饋分年辦理，無單一總預算金額。",
+          "en": "Executed via housing fund and developer land share-backs; no single cap."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "四年地方淨增 +9,577 戶高居六都之冠，且留下 9,040 戶地方規劃儲備供下任接軌。",
+        "pro_en": "Led all 6 cities in local net additions (+9,577) and left 9,040 local pipeline units for the next term.",
+        "con_zh": "受中央案量縮減（-3,839 戶）拖累尚未跨過 4.5 萬戶門檻，且大量規劃案仍須待下任落實發包動工。",
+        "con_en": "Central cuts (-3,839) kept total shy of 45,000, and the 9,040 planning units still require real construction."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅統計平台",
+          "label_en": "MOI Social Housing Portal",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "tier": "ngo_media",
+          "is_ngo": true,
+          "label_zh": "OURs 六都社宅對帳（NGO）",
+          "label_en": "OURs 6-City Audit (NGO)",
+          "url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+        }
+      ]
+    },
+    {
+      "id": "NTP-02",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 75.0,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 施政目標 #2",
+        "en": "2022 Platform #2"
+      },
+      "title": {
+        "zh": "三環六線捷運路網（安坑輕軌通車、三鶯線推進）",
+        "en": "3-Ring 6-Line MRT (Ankeng LRT Open & Sanying Line)"
+      },
+      "metric_summary": {
+        "zh": "75% · 安坑輕軌 2023 通車，三鶯線邁入測試收尾",
+        "en": "75% · Ankeng LRT opened 2023; Sanying Line in final testing"
+      },
+      "excerpt": {
+        "zh": "完成安坑輕軌通車營運，並全力推進捷運三鶯線、萬大中和線與新北樹林線。",
+        "en": "Open Ankeng LRT and advance Sanying, Wanda-Zhonghe, and Shulin MRT lines."
+      },
+      "budget": {
+        "estimated_display": "NT$ 502 億（三鶯線）",
+        "actual_display": "跨年執行中（審計追蹤）",
+        "exec_rate_pct": 91.5,
+        "na_reason": null
+      },
+      "relay_timeline": [
+        {
+          "mayor_zh": "朱立倫",
+          "mayor_en": "Chu",
+          "party": "KMT",
+          "role_zh": "核定與動工",
+          "role_en": "Approved & Started",
+          "is_current": false,
+          "url": "https://www.dorts.ntpc.gov.tw/"
+        },
+        {
+          "mayor_zh": "侯友宜",
+          "mayor_en": "Hou",
+          "party": "KMT",
+          "role_zh": "安坑通車・三鶯測試",
+          "role_en": "Ankeng Open · Sanying Test",
+          "is_current": true,
+          "url": "https://www.dorts.ntpc.gov.tw/"
+        },
+        {
+          "mayor_zh": "李四川",
+          "mayor_en": "Lee",
+          "party": "KMT",
+          "role_zh": "下屆接棒通車營運",
+          "role_en": "Next Term Launch",
+          "is_current": false,
+          "url": "https://www.dorts.ntpc.gov.tw/"
+        }
+      ],
+      "pro_con": {
+        "pro_zh": "安坑輕軌順利營運且三鶯線進度穩定推進，強化三峽鶯歌往返雙北骨幹。",
+        "pro_en": "Ankeng LRT operating smoothly and Sanying Line progressing toward launch.",
+        "con_zh": "安坑輕軌運量與轉乘距離屢遭議會檢討，三鶯線曾因缺工修正通車時程。",
+        "con_en": "Councilors critique Ankeng ridership/transfers; Sanying timeline shifted due to labor shortages."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部新北決算審核報告",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "新北捷運工程局進度專區",
+          "label_en": "New Taipei DORTS",
+          "url": "https://www.dorts.ntpc.gov.tw/"
+        }
+      ]
+    }
+  ],
+  "term2": [
+    {
+      "id": "NTP2-01",
+      "category": "housing",
+      "quantifiable": true,
+      "progress_pct": 0.0,
+      "status_stage": "day0",
+      "carry_over": true,
+      "source_ref": {
+        "zh": "跨屆延續 · 2026 政見",
+        "en": "Carry-Over · 2026 Pledge"
+      },
+      "title": {
+        "zh": "落實 9,040 戶地方社宅儲備發包動工",
+        "en": "Convert 9,040 Local Planning Housing Units to Construction"
+      },
+      "metric_summary": {
+        "zh": "0% (Day 0) · 2026/12/25 李四川就任起算",
+        "en": "0% (Day 0) · Starts Dec 25, 2026 under Mayor Lee"
+      },
+      "excerpt": {
+        "zh": "將前任移交之 9,040 戶規劃中社宅案源加速轉為實質招標與動工。",
+        "en": "Accelerate tendering and groundbreaking on the 9,040 inherited planning units."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "待 2026/12/25 新市府就職後依 FY2027 預算追蹤。",
+          "en": "Pending inauguration and FY2027 municipal budget."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "接手全國最充足之地方社宅儲備庫存，具高度執行基礎。",
+        "pro_en": "Inherits Taiwan's largest local planning stock.",
+        "con_zh": "面臨營造成本居高不下與中央補助緊縮風險。",
+        "con_en": "Faces high construction costs and potential central subsidy cuts."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅平台",
+          "label_en": "MOI Housing Portal",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        }
+      ]
+    }
+  ],
+  "bonus": [
+    {
+      "id": "NTP-B01",
+      "category": "env",
+      "quantifiable": false,
+      "progress_pct": null,
+      "status_stage": "done",
+      "is_bonus": true,
+      "source_ref": {
+        "zh": "重大治理成果",
+        "en": "Major Governance Milestone"
+      },
+      "title": {
+        "zh": "塭仔圳市地重劃與五股夏綠地違建整備",
+        "en": "Wenzaizhen Land Readjustment & Wugu Greening"
+      },
+      "metric_summary": {
+        "zh": "方向性重大開發 · 持續交付公共設施與公園用地",
+        "en": "Major Urban Redevelopment · Ongoing Public Works Delivery"
+      },
+      "latest_update": {
+        "date": "2026/10",
+        "zh": "塭仔圳多條主幹道與公園綠地陸續完工開放。",
+        "en": "Multiple arterial roads and parks in Wenzaizhen completed and opened.",
+        "url": "https://www.ntpc.gov.tw/"
+      },
+      "excerpt": {
+        "zh": "整頓數十年違章工廠聚落，重劃釋出住宅、產業與公園綠地。",
+        "en": "Cleared decades-old illegal factory clusters for planned residential, industrial, and park space."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "屬自償性市地重劃基金運作，由抵費地支應。",
+          "en": "Self-liquidating land readjustment fund."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "大幅改善消防公安與都市景觀，為新北核心區釋出大面積可開發土地。",
+        "pro_en": "Greatly improved fire safety and urban landscape while unlocking core land.",
+        "con_zh": "部分中小工廠搬遷安置與租金成本上升曾引發產業團體陳情。",
+        "con_en": "Small factories raised concerns over relocation logistics and higher rents."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "新北市政府地政局專區",
+          "label_en": "New Taipei Land Admin Portal",
+          "url": "https://www.land.ntpc.gov.tw/"
+        }
+      ]
+    }
+  ],
+  "controversies": [
+    {
+      "id": "NTP-C01",
+      "title": {
+        "zh": "新北中央社宅案量縮減（-3,839 戶）歸責爭議",
+        "en": "New Taipei Central Housing Cuts (-3,839 Units) Attribution"
+      },
+      "date_tag": "2026/09 內政部數據",
+      "jurisdiction": {
+        "zh": "中央興辦案由內政部國家住都中心主責選址與預算，地方政府協助都市計畫變更與建照審查。",
+        "en": "Central HURC leads central project siting/funding while municipal govt handles zoning & permits."
+      },
+      "city_position": {
+        "zh": "新北市府指出地方自辦淨增 +9,577 戶全國第一，中央案量下滑係中央調整政策目標與基地撤案所致。",
+        "en": "City notes its +9,577 local net gain led Taiwan; drop came from central target cuts and cancellations."
+      },
+      "critic_position": {
+        "zh": "中央與民代回應部分國有地整合與都市計畫審議耗時，且全國社宅政策正逐步轉向包租代管與租金補貼並行。",
+        "en": "Central officials cite land/zoning hurdles and a broader national pivot balancing direct builds with rental subsidies."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅即時統計",
+          "label_en": "MOI Housing Data",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "tier": "ngo_media",
+          "is_ngo": true,
+          "label_zh": "OURs 六都社宅評比（NGO）",
+          "label_en": "OURs 6-City Audit (NGO)",
+          "url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+        }
+      ]
+    }
+  ]
+}

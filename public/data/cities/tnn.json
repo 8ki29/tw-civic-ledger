@@ -1,0 +1,215 @@
+{
+  "id": "tnn",
+  "code": "TNN",
+  "name": {
+    "zh": "臺南市",
+    "en": "Tainan"
+  },
+  "short_mayor": {
+    "zh": "黃偉哲 → 陳亭妃",
+    "en": "Huang → Chen"
+  },
+  "transition_type": "succession",
+  "term1_mayor": {
+    "zh": "黃偉哲",
+    "en": "Huang Wei-cher",
+    "party": "DPP"
+  },
+  "term2_mayor": {
+    "zh": "陳亭妃",
+    "en": "Chen Ting-fei",
+    "party": "DPP"
+  },
+  "fiscal_highlight": {
+    "zh": "地方社宅達成率 30.2%（+258 戶），地方與中央規劃案源雙雙歸零",
+    "en": "Local Housing 30.2% (+258); Both Local & Central Pipelines Left = 0"
+  },
+  "term1": [
+    {
+      "id": "TNN-01",
+      "category": "housing",
+      "quantifiable": true,
+      "progress_pct": 30.2,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 地方社宅 7,000 戶目標",
+        "en": "2022 Local 7,000-Unit Target"
+      },
+      "title": {
+        "zh": "臺南公宅地方自辦目標 7,000 戶",
+        "en": "Tainan Municipal Social Housing 7,000-Unit Target"
+      },
+      "metric_summary": {
+        "zh": "2,117 / 7,000 戶地方案量（30.2% · 地方 +258 · 中央 +4,123）",
+        "en": "2,117 / 7,000 local (30.2% · Local +258 · Central +4,123)"
+      },
+      "excerpt": {
+        "zh": "透過公辦都更回饋與市有地興建臺南公宅，原訂地方目標 7,000 戶。",
+        "en": "Build municipal Tainan social housing via public urban renewal and city land toward 7,000 units."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "多採公辦都更無償分回與中央住都中心興辦，市府獨立資本預算規模較小。",
+          "en": "Relied largely on urban renewal share-backs and Central HURC builds."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "結合公辦都更分回大幅節省市府自籌建築經費，中央亦在南市投入 +4,123 戶。",
+        "pro_en": "Renewal share-backs saved municipal capital outlay, while Central HURC added +4,123 units.",
+        "con_zh": "地方自辦僅完成目標三成，且截至 2026/09 地方與中央規劃中案源均為 0，下任陳亭妃團隊面臨零儲備挑戰。",
+        "con_en": "Local target only ~30% met, and both local and central planning pipelines hit 0 by Sept 2026."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅統計平台",
+          "label_en": "MOI Housing Portal",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "tier": "ngo_media",
+          "is_ngo": true,
+          "label_zh": "OURs 六都社宅對帳（NGO）",
+          "label_en": "OURs 6-City Audit (NGO)",
+          "url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+        }
+      ]
+    },
+    {
+      "id": "TNN-02",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 75.0,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 中選會公報 #2",
+        "en": "2022 CEC Bulletin #2"
+      },
+      "title": {
+        "zh": "臺南市區鐵路地下化推進與捷運藍線核定",
+        "en": "Tainan Rail Undergrounding & MRT Blue Line Approval"
+      },
+      "metric_summary": {
+        "zh": "75% · 鐵路地下化主體高完成度，捷運藍線邁向實質啟動",
+        "en": "75% · Rail undergrounding well advanced; MRT Blue Line advancing"
+      },
+      "excerpt": {
+        "zh": "配合交通部鐵道局加速臺南鐵路地下化工程，並推動臺南第一條捷運藍線核定。",
+        "en": "Coordinate with MOTC on rail undergrounding and push Tainan's first MRT line."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "鐵路地下化主要由交通部鐵道局編列執行，市府負擔地方配合款。",
+          "en": "Led and budgeted primarily by MOTC Railway Bureau with municipal matching funds."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "多年拆遷爭議落幕後主體工程進度顯著加快，有望縫合臺南市區東西向交通。",
+        "pro_en": "Main construction accelerated after land acquisition concluded, bridging east-west city links.",
+        "con_zh": "工期歷經多次調整且施工圍籬長期衝擊市區交通與周邊商家。",
+        "con_en": "Repeated schedule extensions and construction zones strained downtown traffic and local shops."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "交通部鐵道局進度公開",
+          "label_en": "MOTC Railway Bureau",
+          "url": "https://www.rb.gov.tw/"
+        }
+      ]
+    }
+  ],
+  "term2": [
+    {
+      "id": "TNN2-01",
+      "category": "housing",
+      "quantifiable": true,
+      "progress_pct": 0.0,
+      "status_stage": "day0",
+      "carry_over": true,
+      "source_ref": {
+        "zh": "跨屆延續 · 2026 政見",
+        "en": "Carry-Over · 2026 Pledge"
+      },
+      "title": {
+        "zh": "重啟臺南社宅選址（突破地方／中央雙零儲備）",
+        "en": "Restart Tainan Social Housing Siting (From Dual-Zero Pipeline)"
+      },
+      "metric_summary": {
+        "zh": "0% (Day 0) · 2026/12/25 陳亭妃就任起算",
+        "en": "0% (Day 0) · Starts Dec 25, 2026 under Mayor Chen"
+      },
+      "excerpt": {
+        "zh": "針對南市地方與中央規劃中案量均歸零之現況，新任期需盤點新基地重啟社宅供給。",
+        "en": "Address the zero-pipeline gap by identifying new municipal/central housing sites."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "待 2026/12/25 就職後依 FY2027 預算追蹤。",
+          "en": "Pending inauguration and FY2027 budget."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "南科就業人口持續湧入，重啟社宅選址有助平抑租屋壓力。",
+        "pro_en": "Growing Tainan Science Park workforce creates urgent rental demand.",
+        "con_zh": "從零開始選址到完工通常需 4–6 年，任內恐難即時大量交屋。",
+        "con_en": "Starting from zero means new sites take 4–6 years before keys-in-hand."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅平台",
+          "label_en": "MOI Housing Portal",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        }
+      ]
+    }
+  ],
+  "bonus": [],
+  "controversies": [
+    {
+      "id": "TNN-C01",
+      "title": {
+        "zh": "臺南社宅高度仰賴中央且規劃儲備歸零爭議",
+        "en": "Tainan's Heavy Central Reliance & Zero Remaining Housing Pipeline"
+      },
+      "date_tag": "2026/09 內政部數據",
+      "jurisdiction": {
+        "zh": "地方自辦社宅由【臺南市都發局】主責，中央社宅由【內政部國家住都中心】主責。",
+        "en": "Municipal units are led by Tainan UDD; central units by Central HURC."
+      },
+      "city_position": {
+        "zh": "市府強調透過公辦都更無償分回公宅可避免增加市庫舉債，同時積極協助中央住都中心在臺南興辦 4,123 戶。",
+        "en": "City argues public-renewal share-backs avoid municipal debt while supporting Central HURC's +4,123 units."
+      },
+      "critic_position": {
+        "zh": "OURs 與議會指出，過度依賴中央在中央縮減直接興建目標後立即暴露風險，導致 2026/09 地方與中央規劃中儲備雙雙歸零。",
+        "en": "OURs & councilors warn over-reliance on central builds left Tainan exposed once central targets shrank, hitting 0/0 pipeline."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅平台",
+          "label_en": "MOI Housing Portal",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "tier": "ngo_media",
+          "is_ngo": true,
+          "label_zh": "OURs 六都社宅對帳（NGO）",
+          "label_en": "OURs 6-City Audit (NGO)",
+          "url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+        }
+      ]
+    }
+  ]
+}

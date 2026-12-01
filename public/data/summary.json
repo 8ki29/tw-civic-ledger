@@ -1,0 +1,303 @@
+{
+  "version": "2.2.0",
+  "updated_at": "2026-12-01",
+  "exported_at": "2026-12-01T03:17:08Z",
+  "cities": [
+    {
+      "id": "tpe",
+      "code": "TPE",
+      "name": {
+        "zh": "臺北市",
+        "en": "Taipei"
+      },
+      "short_mayor": {
+        "zh": "蔣萬安（連任）",
+        "en": "Chiang (Re-elected)"
+      },
+      "transition_type": "reelected",
+      "term1_mayor": {
+        "zh": "蔣萬安",
+        "en": "Chiang Wan-an",
+        "party": "KMT"
+      },
+      "term2_mayor": {
+        "zh": "蔣萬安",
+        "en": "Chiang Wan-an",
+        "party": "KMT"
+      },
+      "term1_avg_pct": 81.4,
+      "counts": {
+        "term1": 11,
+        "term2": 4,
+        "bonus": 3,
+        "controversies": 2
+      }
+    },
+    {
+      "id": "ntp",
+      "code": "NTP",
+      "name": {
+        "zh": "新北市",
+        "en": "New Taipei"
+      },
+      "short_mayor": {
+        "zh": "侯友宜 → 李四川",
+        "en": "Hou → Lee"
+      },
+      "transition_type": "succession",
+      "term1_mayor": {
+        "zh": "侯友宜",
+        "en": "Hou Yu-ih",
+        "party": "KMT"
+      },
+      "term2_mayor": {
+        "zh": "李四川",
+        "en": "Lee Shu-chuan",
+        "party": "KMT"
+      },
+      "term1_avg_pct": 82.2,
+      "counts": {
+        "term1": 2,
+        "term2": 1,
+        "bonus": 1,
+        "controversies": 1
+      }
+    },
+    {
+      "id": "tao",
+      "code": "TAO",
+      "name": {
+        "zh": "桃園市",
+        "en": "Taoyuan"
+      },
+      "short_mayor": {
+        "zh": "張善政（連任）",
+        "en": "Chang (Re-elected)"
+      },
+      "transition_type": "reelected",
+      "term1_mayor": {
+        "zh": "張善政",
+        "en": "Chang San-cheng",
+        "party": "KMT"
+      },
+      "term2_mayor": {
+        "zh": "張善政",
+        "en": "Chang San-cheng",
+        "party": "KMT"
+      },
+      "term1_avg_pct": 100.0,
+      "counts": {
+        "term1": 3,
+        "term2": 1,
+        "bonus": 0,
+        "controversies": 0
+      }
+    },
+    {
+      "id": "txg",
+      "code": "TXG",
+      "name": {
+        "zh": "臺中市",
+        "en": "Taichung"
+      },
+      "short_mayor": {
+        "zh": "盧秀燕 → 何欣純（輪替）",
+        "en": "Lu → Ho (Flip)"
+      },
+      "transition_type": "flip",
+      "term1_mayor": {
+        "zh": "盧秀燕",
+        "en": "Lu Shiow-yen",
+        "party": "KMT"
+      },
+      "term2_mayor": {
+        "zh": "何欣純",
+        "en": "Ho Hsin-chun",
+        "party": "DPP"
+      },
+      "term1_avg_pct": 75.0,
+      "counts": {
+        "term1": 2,
+        "term2": 1,
+        "bonus": 0,
+        "controversies": 1
+      }
+    },
+    {
+      "id": "tnn",
+      "code": "TNN",
+      "name": {
+        "zh": "臺南市",
+        "en": "Tainan"
+      },
+      "short_mayor": {
+        "zh": "黃偉哲 → 陳亭妃",
+        "en": "Huang → Chen"
+      },
+      "transition_type": "succession",
+      "term1_mayor": {
+        "zh": "黃偉哲",
+        "en": "Huang Wei-cher",
+        "party": "DPP"
+      },
+      "term2_mayor": {
+        "zh": "陳亭妃",
+        "en": "Chen Ting-fei",
+        "party": "DPP"
+      },
+      "term1_avg_pct": 52.6,
+      "counts": {
+        "term1": 2,
+        "term2": 1,
+        "bonus": 0,
+        "controversies": 1
+      }
+    },
+    {
+      "id": "khh",
+      "code": "KHH",
+      "name": {
+        "zh": "高雄市",
+        "en": "Kaohsiung"
+      },
+      "short_mayor": {
+        "zh": "陳其邁 → 賴瑞隆",
+        "en": "Chen → Lai"
+      },
+      "transition_type": "succession",
+      "term1_mayor": {
+        "zh": "陳其邁",
+        "en": "Chen Chi-mai",
+        "party": "DPP"
+      },
+      "term2_mayor": {
+        "zh": "賴瑞隆",
+        "en": "Lai Jui-lung",
+        "party": "DPP"
+      },
+      "term1_avg_pct": 100.0,
+      "counts": {
+        "term1": 3,
+        "term2": 1,
+        "bonus": 0,
+        "controversies": 1
+      }
+    }
+  ],
+  "housing_comparison": [
+    {
+      "city_id": "ntp",
+      "city_zh": "新北市",
+      "city_en": "New Taipei",
+      "mayor_zh": "侯友宜",
+      "mayor_en": "Hou",
+      "party": "KMT",
+      "target": 45000,
+      "total": 40183,
+      "headline_pct": 89.3,
+      "local_net": 9577,
+      "central_net": -3839,
+      "local_pipeline": 9040,
+      "central_pipeline": 1612,
+      "why_zh": "地方自辦 +9,577 戶全國第一，但中央案量撤案縮減 -3,839 戶。",
+      "why_en": "#1 local growth (+9,577), offset by -3,839 central planning cuts.",
+      "proof_url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7",
+      "ours_url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+    },
+    {
+      "city_id": "txg",
+      "city_zh": "臺中市",
+      "city_en": "Taichung",
+      "mayor_zh": "盧秀燕",
+      "mayor_en": "Lu",
+      "party": "KMT",
+      "target": 10000,
+      "total": 18294,
+      "headline_pct": 107.2,
+      "local_net": 3284,
+      "central_net": 3510,
+      "local_pipeline": 0,
+      "central_pipeline": 640,
+      "why_zh": "地方自辦破萬戶達標（+3,284 戶 #2），但 2026/09 地方規劃儲備歸零。",
+      "why_en": "Local target met (+3,284, #2), but local planning pipeline hit 0.",
+      "proof_url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7",
+      "ours_url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+    },
+    {
+      "city_id": "tao",
+      "city_zh": "桃園市",
+      "city_en": "Taoyuan",
+      "mayor_zh": "張善政",
+      "mayor_en": "Chang",
+      "party": "KMT",
+      "target": 13000,
+      "total": 19961,
+      "headline_pct": 153.5,
+      "local_net": 2397,
+      "central_net": 4627,
+      "local_pipeline": 1465,
+      "central_pipeline": 920,
+      "why_zh": "地方與中央雙雙正成長，且維持千戶以上規劃庫存。",
+      "why_en": "Positive growth from both local and central builds with healthy pipeline.",
+      "proof_url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7",
+      "ours_url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+    },
+    {
+      "city_id": "tpe",
+      "city_zh": "臺北市",
+      "city_en": "Taipei",
+      "mayor_zh": "蔣萬安",
+      "mayor_en": "Chiang",
+      "party": "KMT",
+      "target": 50000,
+      "total": 26881,
+      "headline_pct": 53.8,
+      "local_net": 1720,
+      "central_net": -3706,
+      "local_pipeline": 274,
+      "central_pipeline": 150,
+      "why_zh": "地方完工 7,645 戶、淨增 +1,720 戶，但受中央撤案 -3,706 戶拖累且儲備剩 274 戶。",
+      "why_en": "Local +1,720, but central cuts (-3,706) shrank total; only 274 local pipeline left.",
+      "proof_url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7",
+      "ours_url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+    },
+    {
+      "city_id": "tnn",
+      "city_zh": "臺南市",
+      "city_en": "Tainan",
+      "mayor_zh": "黃偉哲",
+      "mayor_en": "Huang",
+      "party": "DPP",
+      "target": 7000,
+      "total": 11180,
+      "headline_pct": 30.2,
+      "local_net": 258,
+      "central_net": 4123,
+      "local_pipeline": 0,
+      "central_pipeline": 0,
+      "why_zh": "高度仰賴中央興辦（+4,123 戶），地方僅 +258 戶且雙方儲備皆歸零。",
+      "why_en": "Relied heavily on central (+4,123); local +258 and both pipelines at 0.",
+      "proof_url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7",
+      "ours_url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+    },
+    {
+      "city_id": "khh",
+      "city_zh": "高雄市",
+      "city_en": "Kaohsiung",
+      "mayor_zh": "陳其邁",
+      "mayor_en": "Chen",
+      "party": "DPP",
+      "target": 15000,
+      "total": 23046,
+      "headline_pct": 153.6,
+      "local_net": -45,
+      "central_net": 10499,
+      "local_pipeline": 0,
+      "central_pipeline": 530,
+      "why_zh": "中央狂增 +10,499 戶全國第一；地方規劃撤案／調整使地方淨變動為 -45 戶、儲備歸零。",
+      "why_en": "Central surged +10,499 (#1); local planning adjustments left local net at -45 and pipeline at 0.",
+      "proof_url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7",
+      "ours_url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+    }
+  ]
+}

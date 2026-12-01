@@ -1,0 +1,305 @@
+{
+  "id": "khh",
+  "code": "KHH",
+  "name": {
+    "zh": "高雄市",
+    "en": "Kaohsiung"
+  },
+  "short_mayor": {
+    "zh": "陳其邁 → 賴瑞隆",
+    "en": "Chen → Lai"
+  },
+  "transition_type": "succession",
+  "term1_mayor": {
+    "zh": "陳其邁",
+    "en": "Chen Chi-mai",
+    "party": "DPP"
+  },
+  "term2_mayor": {
+    "zh": "賴瑞隆",
+    "en": "Lai Jui-lung",
+    "party": "DPP"
+  },
+  "fiscal_highlight": {
+    "zh": "輕軌成圓通車・台積電設廠；社宅中央 +10,499 但地方淨增 -45",
+    "en": "Light Rail Loop Done & TSMC Fab; Housing Central +10,499 vs Local -45"
+  },
+  "term1": [
+    {
+      "id": "KHH-01",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 中選會公報 #1",
+        "en": "2022 CEC Bulletin #1"
+      },
+      "title": {
+        "zh": "高雄環狀輕軌全線成圓通車營運",
+        "en": "Complete Full Loop of Kaohsiung Circular Light Rail"
+      },
+      "metric_summary": {
+        "zh": "100% · 2024/01 全線 38 站成圓通車",
+        "en": "100% · Full 38-station loop opened Jan 2024"
+      },
+      "excerpt": {
+        "zh": "完成大順路最後一哩路施工並實現高雄環狀輕軌全線 38 站成圓營運。",
+        "en": "Finish Dashun Rd final segment and open full 38-station circular light rail."
+      },
+      "budget": {
+        "estimated_display": "NT$ 165.37 億（總核定）",
+        "actual_display": "已完工決算審查中",
+        "exec_rate_pct": 98.2,
+        "na_reason": null
+      },
+      "relay_timeline": [
+        {
+          "mayor_zh": "陳菊",
+          "mayor_en": "Chen Chu",
+          "party": "DPP",
+          "role_zh": "一階動工通車",
+          "role_en": "Phase 1 Open",
+          "is_current": false,
+          "url": "https://mtbu.kcg.gov.tw/"
+        },
+        {
+          "mayor_zh": "韓國瑜",
+          "mayor_en": "Han",
+          "party": "KMT",
+          "role_zh": "爭議路段暫停評估",
+          "role_en": "Paused for Review",
+          "is_current": false,
+          "url": "https://mtbu.kcg.gov.tw/"
+        },
+        {
+          "mayor_zh": "陳其邁",
+          "mayor_en": "Chen Chi-mai",
+          "party": "DPP",
+          "role_zh": "復工並全線成圓",
+          "role_en": "Resumed & Completed Loop",
+          "is_current": true,
+          "url": "https://mtbu.kcg.gov.tw/"
+        }
+      ],
+      "pro_con": {
+        "pro_zh": "全線成圓後運量翻倍成長並保留大順路雨豆樹綠廊，串聯美術館與亞灣區。",
+        "pro_en": "Full loop doubled ridership, preserved Dashun Rd tree canopy, and linked key districts.",
+        "con_zh": "平面路權導致大順路尖峰左轉受限與路口汽機車爭道問題，仍持續遭部分通勤族批評。",
+        "con_en": "At-grade tracks restricted left turns and raised junction friction for motorists on Dashun Rd."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部高雄決算審核",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "高雄市捷運工程局專區",
+          "label_en": "Kaohsiung MRT Bureau",
+          "url": "https://mtbu.kcg.gov.tw/"
+        }
+      ]
+    },
+    {
+      "id": "KHH-02",
+      "category": "housing",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 社宅目標 1.5 萬戶",
+        "en": "2022 Target: 15,000 Units"
+      },
+      "title": {
+        "zh": "高雄社會住宅總量達 1.5 萬戶以上",
+        "en": "Kaohsiung Social Housing 15,000-Unit Target"
+      },
+      "metric_summary": {
+        "zh": "23,046 / 15,000 戶（153.6% · 但地方淨增 -45 · 中央 +10,499）",
+        "en": "23,046 / 15,000 total (153.6% · Local -45 · Central +10,499)"
+      },
+      "excerpt": {
+        "zh": "與中央攜手推動高雄社會住宅突破 1.5 萬戶，滿足產業園區與青年居住需求。",
+        "en": "Partner with central govt to surpass 15,000 social housing units in Kaohsiung."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "逾八成新增案量由中央住都中心興辦與出資，市府主要配合土地與審議。",
+          "en": "Over 80% of growth was funded & built by Central HURC."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "全市總興辦量突破 2.3 萬戶大幅超越原定 1.5 萬戶目標，實質供給量居南臺灣第一。",
+        "pro_en": "Total stock hit 23,046, easily surpassing the 15,000 goal and leading southern Taiwan.",
+        "con_zh": "地方自辦淨增反而為 -45 戶且地方規劃中案源歸零（0 戶），高度仰賴中央挹注引發檢討。",
+        "con_en": "Municipal-only net change was -45 units with 0 local pipeline left, drawing critique over central dependence."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅統計平台",
+          "label_en": "MOI Housing Portal",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "tier": "ngo_media",
+          "is_ngo": true,
+          "label_zh": "OURs 六都社宅對帳（NGO）",
+          "label_en": "OURs 6-City Audit (NGO)",
+          "url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+        }
+      ]
+    },
+    {
+      "id": "KHH-03",
+      "category": "economy",
+      "quantifiable": false,
+      "progress_pct": null,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 中選會公報 #3",
+        "en": "2022 CEC Bulletin #3"
+      },
+      "title": {
+        "zh": "半導體 S 廊帶與亞灣 2.0 智慧科技創新園區",
+        "en": "Semiconductor S-Corridor & Asia New Bay Area 2.0"
+      },
+      "metric_summary": {
+        "zh": "方向性願景 · 台積電楠梓廠推進與演唱會經濟成型",
+        "en": "Directional Vision · TSMC Nanzih Fab & Concert Economy"
+      },
+      "latest_update": {
+        "date": "2026/11",
+        "zh": "台積電楠梓先進製程廠區持續擴建，亞灣雲端與軟體大廠進駐。",
+        "en": "TSMC Nanzih advanced fab expanding alongside Asia New Bay cloud/software tenants.",
+        "url": "https://edbkcg.kcg.gov.tw/"
+      },
+      "excerpt": {
+        "zh": "加速楠梓產業園區招商與亞灣 2.0 數位轉型，推動高雄從重工業轉向高科技服務業。",
+        "en": "Transform Kaohsiung from heavy industry to semiconductors and software via Nanzih & Asia New Bay 2.0."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "屬中央 5G AIoT 計畫、市府園區整備與民間投資複合推進，不計入量化 % 分母。",
+          "en": "Combined central, municipal, and private investment; excluded from quantitative %."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "成功爭取台積電先進製程設廠並帶動旅宿餐飲與大型國際演唱會經濟。",
+        "pro_en": "Landed TSMC advanced fabs and spurred hospitality/international concert revenues.",
+        "con_zh": "在野與在地居民關注北高雄房價物價飆升、水電供應壓力以及傳統工業區薪資落差。",
+        "con_en": "Critics flag sharp housing inflation in north Kaohsiung, utility demands, and wage gaps in legacy sectors."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "高雄市經發局招商專區",
+          "label_en": "Kaohsiung EDB Portal",
+          "url": "https://edbkcg.kcg.gov.tw/"
+        },
+        {
+          "tier": "ngo_media",
+          "label_zh": "中央社 CNA 產業轉型報導",
+          "label_en": "CNA Industry Coverage",
+          "url": "https://www.cna.com.tw/"
+        }
+      ]
+    }
+  ],
+  "term2": [
+    {
+      "id": "KHH2-01",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 25.0,
+      "status_stage": "budgeted",
+      "carry_over": true,
+      "source_ref": {
+        "zh": "跨屆延續 · 2026 政見",
+        "en": "Carry-Over · 2026 Pledge"
+      },
+      "title": {
+        "zh": "捷運黃線、小港林園線主體工程推進",
+        "en": "Advance Kaohsiung MRT Yellow & Xiaogang-Linyuan Lines"
+      },
+      "metric_summary": {
+        "zh": "25% · 已動工發包，2026/12/25 賴瑞隆接棒考核工程進度",
+        "en": "25% · Underway; Mayor-Elect Lai takes over progress tracking Dec 25"
+      },
+      "excerpt": {
+        "zh": "延續高雄捷運四線齊發，推動黃線與小港林園線各土建機電標案如期施工。",
+        "en": "Continue four-line MRT buildout, keeping Yellow & Xiaogang-Linyuan lines on schedule."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "待 FY2027 新任市府接手後逐年對照預算執行率。",
+          "en": "Will track annual execution rates starting FY2027."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "串聯澄清湖、鳳山與林園石化工業區通勤走廊。",
+        "pro_en": "Connects Fengshan, Chengcing Lake, and Linyuan industrial commuters.",
+        "con_zh": "捷運黃線曾因物價修正總經費大幅增加，後續財政分擔與交通黑暗期考驗新團隊。",
+        "con_en": "Cost inflation sharply raised Yellow Line budgets; fiscal load and road closures test next administration."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "高雄市捷運工程局",
+          "label_en": "Kaohsiung MRT Bureau",
+          "url": "https://mtbu.kcg.gov.tw/"
+        }
+      ]
+    }
+  ],
+  "bonus": [],
+  "controversies": [
+    {
+      "id": "KHH-C01",
+      "title": {
+        "zh": "為何高雄地方社宅淨增為負數（-45 戶），不是被拆掉了嗎？",
+        "en": "Why Is Kaohsiung's Local Social Housing Net Change Negative (-45)?"
+      },
+      "date_tag": "2026/09 內政部數據",
+      "jurisdiction": {
+        "zh": "內政部統計將「規劃中」計入興辦總量。負數並非拆除已完工住宅，而是原本列於【規劃中】的地方基地調整設計、縮減戶數或移轉／撤案所致。",
+        "en": "MOI totals include 'Planning' units. Negative numbers do NOT mean demolishing apartments—they reflect design rescoping or canceling earlier planning-stage sites."
+      },
+      "city_position": {
+        "zh": "高雄市府強調社宅推動講求中央地方合作「不分你我」，2022–2026 全市總量由約 1.26 萬戶暴增至 23,046 戶（其中中央住都中心淨增 +10,499 戶居全國第一），實質照顧市民。",
+        "en": "City Hall emphasizes seamless central-local partnership that doubled total stock to 23,046 units (+10,499 from Central HURC, #1 nationwide)."
+      },
+      "critic_position": {
+        "zh": "OURs 評比與在野質疑，高雄地方規劃中案源從 2022 年的 850 戶降至 2026/09 的 0 戶（淨變動 -45 戶），過度仰賴中央在未來中央縮減補助時恐讓地方無案可推。",
+        "en": "OURs & critics note Kaohsiung's local planning pipeline fell from 850 to 0 (-45 net local), warning over-reliance on central funding leaves no local backup."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅即時統計表",
+          "label_en": "MOI Official Housing Table",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "tier": "ngo_media",
+          "is_ngo": true,
+          "label_zh": "OURs 2022–2026 六都社宅對帳（NGO）",
+          "label_en": "OURs 6-City Housing Audit (NGO)",
+          "url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>政見對帳單 CivicLedger v2.2 — 臺灣六都施政追蹤</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <!-- 頂部導覽列 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <div class="brand-mark" aria-hidden="true">CL</div>
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <h1 id="brand-title">政見對帳單 CivicLedger</h1>
+            <span class="ver-badge">v2.2</span>
+            <span id="transition-pill" class="transition-pill">載入中...</span>
+          </div>
+          <p id="brand-subtitle" class="brand-subtitle">看證據，讓民眾自己判斷 · 臺灣六都施政與預算公開對帳</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <label class="search-box" for="global-search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="global-search"
+            type="search"
+            placeholder="搜尋政見、鮮奶、砍樹、社宅..."
+            autocomplete="off"
+          />
+        </label>
+        <button id="btn-modal" type="button" class="ctrl-btn">📡 爬蟲架構 &amp; 即時測試</button>
+        <button id="btn-lang" type="button" class="ctrl-btn">EN</button>
+        <button id="btn-theme" type="button" class="ctrl-btn icon-only" aria-label="切換深淺色主題">🌙</button>
+      </div>
+    </div>
+
+    <!-- 7 欄等寬六都＋比較切換列（已移除得票率 %，修復英文版截斷） -->
+    <nav id="city-bar" class="city-bar" aria-label="六都切換"></nav>
+  </header>
+
+  <main class="main-container">
+    <!-- 載入／錯誤提示區 -->
+    <div id="loading-state" class="state-banner">正在讀取公開對帳資料...</div>
+    <div id="error-state" class="state-banner error hidden"></div>
+
+    <!-- 單一縣市主視圖 -->
+    <section id="city-view" class="hidden">
+      <!-- 城市摘要表頭 -->
+      <div id="city-hero" class="city-hero"></div>
+
+      <!-- 任期／成果／爭議分頁列 ＋ 快速勾選 -->
+      <div class="toolbar-row">
+        <div id="sub-tabs" class="sub-tabs" role="tablist"></div>
+        <div class="quick-toggles">
+          <label id="toggle-bonus-wrap" class="toggle-label">
+            <input id="toggle-bonus" type="checkbox" />
+            <span id="lbl-toggle-bonus">同時顯示政見外成果（如生生喝鮮奶）</span>
+          </label>
+          <label id="toggle-directional-wrap" class="toggle-label">
+            <input id="toggle-directional" type="checkbox" checked />
+            <span id="lbl-toggle-directional">顯示方向性願景</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- 水平分類篩選列（取代舊版側邊欄） -->
+      <div id="category-section" class="category-section">
+        <div class="section-mini-head">
+          <span id="lbl-category-hint">依施政領域篩選（點擊即可切換）</span>
+          <span id="cards-count-badge" class="mono-muted"></span>
+        </div>
+        <div id="category-bar" class="category-bar"></div>
+      </div>
+
+      <!-- 來源可信度分層圖例 -->
+      <div id="source-legend" class="source-legend"></div>
+
+      <!-- 政見／成果／爭議卡片清單 -->
+      <div id="cards-container" class="cards-container"></div>
+    </section>
+
+    <!-- 六都比較總覽視圖 -->
+    <section id="compare-view" class="hidden">
+      <div class="compare-header">
+        <div>
+          <h2 id="compare-title">六都社宅對帳排行（2022–2026）</h2>
+          <p id="compare-subtitle" class="muted-text">
+            拆開「地方自辦」與「中央住都中心」實績，避免帳面總量掩蓋真實貢獻與案源斷層。
+          </p>
+        </div>
+        <div id="compare-metrics" class="metric-pills"></div>
+      </div>
+
+      <div id="why-negative-box" class="why-negative-box"></div>
+      <div id="compare-chart" class="compare-chart-card"></div>
+      <div id="compare-table-wrap" class="compare-table-card"></div>
+    </section>
+  </main>
+
+  <!-- 爬蟲資安架構 & 即時開放資料測試視窗 -->
+  <div id="scraper-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 id="modal-heading">Push-Only 爬蟲架構與即時資料驗證</h2>
+        <button id="btn-close-modal" type="button" class="ctrl-btn icon-only" aria-label="關閉視窗">✕</button>
+      </div>
+
+      <div id="modal-tabs" class="modal-tabs">
+        <button type="button" class="modal-tab active" data-mtab="arch" id="mtab-arch-btn">🔒 資安與拆檔架構</button>
+        <button type="button" class="modal-tab" data-mtab="live" id="mtab-live-btn">📡 即時 API 抓取測試</button>
+      </div>
+
+      <div id="modal-tab-arch" class="modal-body">
+        <p id="arch-intro" class="muted-text">
+          本站採用單向推送（Push-Only）靜態架構：Linux 主機不開對外 Port，爬蟲先寫入私有 SQLite 資料庫保留歷史紀錄，再匯出純靜態 JSON 推上 Cloudflare Pages。
+        </p>
+        <div class="arch-flow">
+          <div class="arch-node private">
+            <div class="arch-tag">🔒 Linux 私有層（零對外 Port）</div>
+            <strong>scraper/civic.db + scrape.py</strong>
+            <span>每日抓 .gov.tw 數字與新聞摘要</span>
+          </div>
+          <div class="arch-arrow">➔</div>
+          <div class="arch-node build">
+            <div class="arch-tag">⚙️ 自動拆檔匯出</div>
+            <strong>init_and_export.py</strong>
+            <span>產出 public/data/cities/*.json</span>
+          </div>
+          <div class="arch-arrow">➔</div>
+          <div class="arch-node public">
+            <div class="arch-tag">🌐 公開靜態邊緣（抗 DDoS）</div>
+            <strong>GitHub 稽核 ➔ Cloudflare Pages</strong>
+            <span>純靜態 JSON，零資料庫攻擊面</span>
+          </div>
+        </div>
+        <div id="live-meta-info" class="meta-debug-box"></div>
+      </div>
+
+      <div id="modal-tab-live" class="modal-body hidden">
+        <p id="live-intro" class="muted-text">
+          可直接從瀏覽器向臺北市交通局 YouBike 2.0 官方開放資料端點發起即時請求，驗證並更新臺北「YouBike 前 30 分鐘免費」卡片上的即時站數。
+        </p>
+        <div class="live-actions">
+          <button id="btn-fetch-youbike" type="button" class="primary-btn">🚲 即時抓取臺北 YouBike 2.0 開放資料</button>
+        </div>
+        <div id="youbike-status" class="status-output">尚未執行即時抓取。</div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span id="footer-left">政見對帳單 CivicLedger v2.2 · 純靜態 JSON 開源公民對帳工具</span>
+      <span id="footer-right">Show Receipts, Let Citizens Think · Honest N/A · Zero Spin</span>
+    </div>
+  </footer>
+</body>
+</html>

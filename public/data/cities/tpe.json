@@ -1,0 +1,1219 @@
+{
+  "id": "tpe",
+  "code": "TPE",
+  "name": {
+    "zh": "臺北市",
+    "en": "Taipei"
+  },
+  "short_mayor": {
+    "zh": "蔣萬安（連任）",
+    "en": "Chiang (Re-elected)"
+  },
+  "transition_type": "reelected",
+  "term1_mayor": {
+    "zh": "蔣萬安",
+    "en": "Chiang Wan-an",
+    "party": "KMT"
+  },
+  "term2_mayor": {
+    "zh": "蔣萬安",
+    "en": "Chiang Wan-an",
+    "party": "KMT"
+  },
+  "fiscal_highlight": {
+    "zh": "任內累計減債逾 NT$430 億（112–114 決算）",
+    "en": "Debt reduced by >NT$43B (FY23–25 audited)"
+  },
+  "term1": [
+    {
+      "id": "TPE-01",
+      "category": "economy",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 中選會公報 #1",
+        "en": "2022 CEC Bulletin #1"
+      },
+      "title": {
+        "zh": "臺北大巨蛋一年內完工啟用並舉辦正式賽事",
+        "en": "Open Taipei Dome Within Year 1 & Host Official Games"
+      },
+      "metric_summary": {
+        "zh": "100% · 2023/12 亞錦賽正式啟用營運",
+        "en": "100% · Opened Dec 2023 for Asian Baseball Championship"
+      },
+      "excerpt": {
+        "zh": "承諾上任一年內完成臺北大巨蛋安全審查、核發使用執照並正式啟用舉辦球賽。",
+        "en": "Pledged to complete safety approvals, issue usage license, and open Taipei Dome within one year."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "屬民間 BOT 興建案（遠雄出資），市府端為安檢協調與使照核發，無獨立資本建設預算。",
+          "en": "Private BOT project (Farglory-funded). City role was safety review & licensing; no standalone capital budget."
+        }
+      },
+      "relay_timeline": [
+        {
+          "mayor_zh": "馬英九",
+          "mayor_en": "Ma",
+          "party": "KMT",
+          "role_zh": "BOT 簽約",
+          "role_en": "BOT Signed",
+          "is_current": false,
+          "url": "https://www.tcc.gov.tw/"
+        },
+        {
+          "mayor_zh": "郝龍斌",
+          "mayor_en": "Hau",
+          "party": "KMT",
+          "role_zh": "動工興建",
+          "role_en": "Groundbreaking",
+          "is_current": false,
+          "url": "https://www.tcc.gov.tw/"
+        },
+        {
+          "mayor_zh": "柯文哲",
+          "mayor_en": "Ko",
+          "party": "TPP",
+          "role_zh": "停工安檢與復工",
+          "role_en": "Safety Halt & Resume",
+          "is_current": false,
+          "url": "https://www.tcc.gov.tw/"
+        },
+        {
+          "mayor_zh": "蔣萬安",
+          "mayor_en": "Chiang",
+          "party": "KMT",
+          "role_zh": "消防核定與開幕",
+          "role_en": "License & Opening",
+          "is_current": true,
+          "url": "https://www.cna.com.tw/"
+        }
+      ],
+      "pro_con": {
+        "pro_zh": "兌現一年內啟用承諾，帶動職棒、國際賽與大型演唱會經濟效益。",
+        "pro_en": "Delivered Year-1 opening; boosted pro baseball, international tournaments, and concert economy.",
+        "con_zh": "屬跨四任接力工程非單一任期興建；2024–2025 年屢傳屋頂漏水，議會要求依約開罰與限期改善。",
+        "con_en": "Spanned four mayors rather than single-term build; recurring roof leaks in 2024–2025 drew council penalties."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "中選會 2022 選舉公報 PDF",
+          "label_en": "CEC 2022 Bulletin PDF",
+          "url": "https://eebulletin.cec.gov.tw/111/02%E8%87%BA%E5%8C%97%E5%B8%82/01%E5%B8%82%E9%95%B7/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市府大巨蛋籌備公開資訊",
+          "label_en": "Taipei Dome Official Portal",
+          "url": "https://www.gov.taipei/"
+        },
+        {
+          "tier": "ngo_media",
+          "label_zh": "中央社 CNA 啟用與漏水紀實",
+          "label_en": "CNA Opening & Inspection Reports",
+          "url": "https://www.cna.com.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-02",
+      "category": "housing",
+      "quantifiable": true,
+      "progress_pct": 53.8,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 中選會公報 #2",
+        "en": "2022 CEC Bulletin #2"
+      },
+      "title": {
+        "zh": "社會住宅邁向 5 萬戶長期目標",
+        "en": "Social Housing Toward 50,000-Unit Long-Term Goal"
+      },
+      "metric_summary": {
+        "zh": "26,881 / 50,000 戶（地方淨增 +1,720 · 中央 -3,706）",
+        "en": "26,881 / 50,000 units (Local +1,720 · Central -3,706)"
+      },
+      "live_metric": {
+        "label_zh": "內政部 2026/09 統計",
+        "label_en": "MOI Sept 2026 Data",
+        "value_zh": "總計 26,881 戶（地方規劃儲備剩 274 戶）",
+        "value_en": "26,881 total (Local pipeline: 274 left)",
+        "updated_at": "2026-09-30"
+      },
+      "excerpt": {
+        "zh": "延續推動臺北市社會住宅邁向 5 萬戶長期目標，結合公辦都更與市有地分回。",
+        "en": "Continue expanding Taipei social housing toward 50,000 units via public renewal and city land."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "由臺北市住宅基金分案逐年編列並與中央住都中心分辦，無單一總預算上限。",
+          "en": "Funded per-project annually via Taipei Housing Fund & Central HURC; no single cap."
+        }
+      },
+      "relay_timeline": [
+        {
+          "mayor_zh": "郝龍斌",
+          "mayor_en": "Hau",
+          "party": "KMT",
+          "role_zh": "公營住宅起步",
+          "role_en": "Early Public Rental",
+          "is_current": false,
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "mayor_zh": "柯文哲",
+          "mayor_en": "Ko",
+          "party": "TPP",
+          "role_zh": "大規模動工興辦",
+          "role_en": "Mass Groundbreaking",
+          "is_current": false,
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "mayor_zh": "蔣萬安",
+          "mayor_en": "Chiang",
+          "party": "KMT",
+          "role_zh": "完工交屋・儲備驟減",
+          "role_en": "Completions · Low Pipeline",
+          "is_current": true,
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        }
+      ],
+      "past_mayor_housing": [
+        {
+          "mayor_zh": "郝龍斌",
+          "mayor_en": "Hau Lung-bin",
+          "party": "KMT",
+          "term": "2006–2014",
+          "started": "約 2,200 戶",
+          "started_per_yr": "~275 戶/年",
+          "completed": "約 1,400 戶",
+          "pipeline_left": "早期基地規劃",
+          "note_zh": "啟動公營住宅政策，興隆、行天宮站等首波基地。",
+          "note_en": "Initiated early public rental housing sites."
+        },
+        {
+          "mayor_zh": "柯文哲",
+          "mayor_en": "Ko Wen-je",
+          "party": "TPP",
+          "term": "2014–2022 (8年)",
+          "started": "8,427 戶",
+          "started_per_yr": "~1,053 戶/年",
+          "completed": "5,807 戶",
+          "pipeline_left": "大批興建中移交下任",
+          "note_zh": "大量動工案於下任期陸續完工；原喊 8 年 5 萬戶後下修為 2 萬戶。",
+          "note_en": "High groundbreaking rate; many units completed in next term."
+        },
+        {
+          "mayor_zh": "蔣萬安",
+          "mayor_en": "Chiang Wan-an",
+          "party": "KMT",
+          "term": "2022–2026 (4年)",
+          "started": "2,504 戶",
+          "started_per_yr": "~626 戶/年",
+          "completed": "7,645 戶",
+          "pipeline_left": "地方規劃中僅剩 274 戶",
+          "note_zh": "4 年完工數超越前任 8 年，但新開工放緩且受中央撤案影響總量不增反減。",
+          "note_en": "4-year completions exceeded Ko's 8-year total, but new starts slowed and local pipeline fell to 274."
+        }
+      ],
+      "pro_con": {
+        "pro_zh": "北市府四年內完成 7,645 戶社宅完工交屋，地方淨增仍維持正成長（+1,720 戶），並增設育兒加籤措施。",
+        "pro_en": "Completed 7,645 units in 4 years with positive local net growth (+1,720) and family lottery bonuses.",
+        "con_zh": "因中央在北市撤案縮減（-3,706 戶）且市府新開工步調放緩，全市帳面總量不增反減，地方規劃中案源僅剩 274 戶恐現斷層。",
+        "con_en": "Central planning cuts (-3,706) plus slower new municipal starts shrank total stock; only 274 local planning units remain."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部不動產資訊平台（社宅）",
+          "label_en": "MOI Social Housing Portal",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市都發局社宅公開資料",
+          "label_en": "Taipei UDD Open Data",
+          "url": "https://data.taipei/"
+        },
+        {
+          "tier": "ngo_media",
+          "is_ngo": true,
+          "label_zh": "OURs 六都社宅評比（NGO）",
+          "label_en": "OURs 6-City Audit (NGO)",
+          "url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-03",
+      "category": "housing",
+      "quantifiable": true,
+      "progress_pct": 85.0,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 中選會公報 #3",
+        "en": "2022 CEC Bulletin #3"
+      },
+      "title": {
+        "zh": "公辦都更降門檻與「都更八箭」加速老屋更新",
+        "en": "Lower Public Urban Renewal Threshold & '8 Arrows' Reform"
+      },
+      "metric_summary": {
+        "zh": "85% · 早鳥意願門檻 90%→75%，截至 2026/05 累計核定逾 730 案",
+        "en": "85% · Threshold cut 90%→75%; 730+ approved cases by May 2026"
+      },
+      "live_metric": {
+        "label_zh": "內政部都更統計",
+        "label_en": "MOI Renewal Stats",
+        "value_zh": "核定及推進中累計 730+ 案",
+        "value_en": "730+ approved/active cases",
+        "updated_at": "2026-05-31"
+      },
+      "excerpt": {
+        "zh": "降低公辦都更第一階段意願門檻至 75%，擴大防災型都更容積獎勵並加速審議。",
+        "en": "Lower Phase-1 consent threshold to 75%, expand disaster-resilience FAR bonuses, and speed up reviews."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "以法規鬆綁、容積獎勵與行政加速為主，屬跨局處常態業務無單一工程預算。",
+          "en": "Primarily regulatory reform & FAR incentives; no standalone capital budget."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "早鳥門檻降至 75% 確實帶動申請件數大幅攀升，老舊危樓與海砂屋成案速度較往年提升。",
+        "pro_en": "Cutting threshold to 75% raised applications and sped up hazardous building renewals.",
+        "con_zh": "民團與學者質疑過度放寬容積獎勵恐推高地價、加重周邊交通與公共設施負荷，且部分弱勢租戶面臨迫遷風險。",
+        "con_en": "Civic groups warn generous FAR bonuses inflate land prices, strain local infrastructure, and risk displacing low-income renters."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部都市更新入口網",
+          "label_en": "MOI Urban Renewal Portal",
+          "url": "https://twur.nlma.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺北市都市更新處專區",
+          "label_en": "Taipei Urban Renewal Office",
+          "url": "https://uro.gov.taipei/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-04",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 50.0,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 中選會公報 #4",
+        "en": "2022 CEC Bulletin #4"
+      },
+      "title": {
+        "zh": "內湖交通改善與捷運環狀線東環段動工推進",
+        "en": "Neihu Traffic Relief & MRT East Ring Line Construction"
+      },
+      "metric_summary": {
+        "zh": "50% · 捷運東環段獲核定並發包先期工程，尖峰壅塞仍待治本",
+        "en": "50% · East Ring Line approved & early works tendered; peak jams persist"
+      },
+      "excerpt": {
+        "zh": "透過短中期路口號誌、快速公車加密，並全力推動捷運環狀線東環段動工，改善內科壅塞。",
+        "en": "Combine short-term signal/bus optimization with MRT East Ring Line groundbreaking for Neihu Tech Park."
+      },
+      "budget": {
+        "estimated_display": "NT$ 1,024.86 億（總核定）",
+        "actual_display": "前期執行中（64.2%）",
+        "exec_rate_pct": 64.2,
+        "na_reason": null
+      },
+      "relay_timeline": [
+        {
+          "mayor_zh": "柯文哲",
+          "mayor_en": "Ko",
+          "party": "TPP",
+          "role_zh": "可行性研究與綜規送審",
+          "role_en": "Feasibility & Planning",
+          "is_current": false,
+          "url": "https://www.dorts.gov.taipei/"
+        },
+        {
+          "mayor_zh": "蔣萬安",
+          "mayor_en": "Chiang",
+          "party": "KMT",
+          "role_zh": "行政院核定與土建發包",
+          "role_en": "Cabinet Approval & Tenders",
+          "is_current": true,
+          "url": "https://web.pcc.gov.tw/"
+        }
+      ],
+      "pro_con": {
+        "pro_zh": "東環段綜合規劃獲核定並啟動實質發包與先期管線遷移，同時增開內科直達公車與調整堤頂大道瓶頸。",
+        "pro_en": "East Ring Line won approval and began tenders/utility shifts alongside new express buses.",
+        "con_zh": "初期招標遇缺工料漲數度流標致年度資本執行率偏低（64.2%）；上班族體感尖峰塞車仍未顯著緩解。",
+        "con_en": "Multiple failed bids amid labor/cost spikes kept early budget execution low (64.2%); commuters still report heavy peak congestion."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "政府電子採購網標案查詢",
+          "label_en": "Gov e-Procurement Tenders",
+          "url": "https://web.pcc.gov.tw/"
+        },
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部北市決算審核報告",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市捷運工程局東環段進度",
+          "label_en": "Taipei DORTS Progress",
+          "url": "https://www.dorts.gov.taipei/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-05",
+      "category": "welfare",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 中選會公報 #5",
+        "en": "2022 CEC Bulletin #5"
+      },
+      "title": {
+        "zh": "生育獎勵金翻倍（首胎 4 萬、二胎 4.5 萬、三胎 5 萬）",
+        "en": "Double Birth Subsidies (NT$40K / 45K / 50K)"
+      },
+      "metric_summary": {
+        "zh": "100% · 2023/04 正式上路發放，龍年申請超預期辦理追加",
+        "en": "100% · Active since Apr 2023; Dragon Year demand slightly exceeded estimate"
+      },
+      "excerpt": {
+        "zh": "第一胎生育獎勵金提高至 4 萬元、第二胎 4.5 萬元、第三胎以上 5 萬元，減輕育兒負擔。",
+        "en": "Raise birth subsidies to NT$40k (1st), NT$45k (2nd), NT$50k (3rd+) to ease childcare costs."
+      },
+      "budget": {
+        "estimated_display": "NT$ 7.2 億（FY24原編）",
+        "actual_display": "NT$ 7.52 億（FY24決算）",
+        "exec_rate_pct": 104.4,
+        "na_reason": null
+      },
+      "pro_con": {
+        "pro_zh": "上任後迅速兌現，為六都最高現金生育補助標準之一，確實減輕新生兒家庭初期開銷。",
+        "pro_en": "Delivered swiftly; among the highest cash birth grants in Taiwan, easing upfront newborn expenses.",
+        "con_zh": "人口學者指出一次性現金補貼難扭轉高房價與托育不足的結構問題，補助過後設籍遷出與少子化趨勢仍未反轉。",
+        "con_en": "Demographers note one-off cash grants rarely offset housing/childcare barriers or reverse long-term fertility decline."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部北市決算審核報告",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市府主計處歲出決算",
+          "label_en": "Taipei DBAS Final Accounts",
+          "url": "https://dbas.gov.taipei/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-06",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 中選會公報 #6",
+        "en": "2022 CEC Bulletin #6"
+      },
+      "title": {
+        "zh": "恢復 YouBike 前 30 分鐘免費與擴充車隊",
+        "en": "Restore Free First-30-Min YouBike & Expand Fleet"
+      },
+      "metric_summary": {
+        "zh": "100% · 2024/02 正式恢復免費並持續擴增站點",
+        "en": "100% · Restored Feb 2024 with ongoing station expansion"
+      },
+      "live_metric": {
+        "label_zh": "YouBike 2.0 每日自動驗證",
+        "label_en": "YouBike 2.0 Daily Verified",
+        "value_zh": "1,826 站 / 16,205 台可借",
+        "value_en": "1,826 stations / 16,205 bikes ready",
+        "updated_at": "2026-12-01"
+      },
+      "excerpt": {
+        "zh": "恢復臺北市 YouBike 前 30 分鐘免費騎乘，並擴充車輛與站點數量，提升綠運輸占比。",
+        "en": "Restore free first-30-minute YouBike rides in Taipei and expand bikes and docking stations."
+      },
+      "budget": {
+        "estimated_display": "NT$ 3.7 億/年",
+        "actual_display": "NT$ 3.62 億（FY24）",
+        "exec_rate_pct": 97.8,
+        "na_reason": null
+      },
+      "pro_con": {
+        "pro_zh": "帶動租借人次創歷史新高，配合電輔車 2.0E 上線提升通勤族最後一哩路接駁意願。",
+        "pro_en": "Drove record ridership and improved last-mile transit connectivity alongside new 2.0E e-bikes.",
+        "con_zh": "免費上路初期尖峰時段熱門站點「無車可借、無柱可還」頻傳，且每年需編列數億元常態性公務預算補貼。",
+        "con_en": "Peak-hour bike/dock shortages spiked after rollout, and the subsidy adds hundreds of millions in recurring annual spending."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部北市決算審核報告",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市交通局 YouBike 即時 API",
+          "label_en": "Taipei DOT YouBike Live API",
+          "url": "https://tcgbusfs.blob.core.windows.net/dotapp/youbike/v2/youbike_immediate.json"
+        }
+      ]
+    },
+    {
+      "id": "TPE-07",
+      "category": "economy",
+      "quantifiable": false,
+      "progress_pct": null,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 中選會公報 #7",
+        "en": "2022 CEC Bulletin #7"
+      },
+      "title": {
+        "zh": "臺北矽谷科技廊帶（串聯內科、北士科、南軟）",
+        "en": "Taipei Silicon Valley Corridor (Neihu–Beishike–Nangang)"
+      },
+      "metric_summary": {
+        "zh": "方向性願景 · 不計入量化 % 分母",
+        "en": "Directional Vision · Excluded from % Denominator"
+      },
+      "latest_update": {
+        "date": "2026/11",
+        "zh": "北士科 T17/T18 地上權重整與輝達（NVIDIA）海外總部選址推進行政程序。",
+        "en": "Beishike T17/T18 land restructuring & NVIDIA Taiwan HQ site procedures advancing.",
+        "url": "https://www.doed.gov.taipei/"
+      },
+      "excerpt": {
+        "zh": "串聯內湖科技園區、北投士林科技園區與南港軟體園區，打造生技與 AI 產業聚落。",
+        "en": "Link Neihu, Beishike, and Nangang parks into an AI & biotech innovation corridor."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "屬跨局處產業招商願景，無單一可量化預算上限，依規則不計入量化完成率。",
+          "en": "Cross-agency economic vision without a single capital cap; excluded from quantitative %."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "成功吸引國際科技大廠洽談進駐北士科與南港，強化臺北 AI 研發總部定位。",
+        "pro_en": "Attracted global tech HQ interest in Beishike & Nangang, boosting Taipei's AI hub profile.",
+        "con_zh": "北士科 T17/T18 地上權案歷經前朝爭議與議會專案調查，園區聯外交通配套尚未完全到位。",
+        "con_en": "Beishike T17/T18 lease disputes triggered council probes, and external transit links remain incomplete."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市產發局招商公開資料",
+          "label_en": "Taipei DOED Investment Portal",
+          "url": "https://www.doed.gov.taipei/"
+        },
+        {
+          "tier": "ngo_media",
+          "label_zh": "中央社 CNA 北士科與總部報導",
+          "label_en": "CNA Beishike Coverage",
+          "url": "https://www.cna.com.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-08",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 75.0,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 中選會公報 #8",
+        "en": "2022 CEC Bulletin #8"
+      },
+      "title": {
+        "zh": "捷運六線齊發與信義線東延段推進",
+        "en": "Six-Line MRT Expansion & Xinyi East Extension"
+      },
+      "metric_summary": {
+        "zh": "75% · 信義線東延段廣慈／奉天宮站邁入收尾，萬大線一期同步推進",
+        "en": "75% · Xinyi East Extension nearing completion; Wanda Line Phase 1 advancing"
+      },
+      "excerpt": {
+        "zh": "推動萬大線、信義線東延段、南北環及東環段等六線捷運工程，加速路網成型。",
+        "en": "Advance Wanda Line, Xinyi East Extension, and Circular Line segments concurrently."
+      },
+      "budget": {
+        "estimated_display": "NT$ 48.7 億（信義東延原編）",
+        "actual_display": "NT$ 57.9 億（修正總預算）",
+        "exec_rate_pct": 118.9,
+        "na_reason": null
+      },
+      "relay_timeline": [
+        {
+          "mayor_zh": "郝龍斌",
+          "mayor_en": "Hau",
+          "party": "KMT",
+          "role_zh": "信義東延核定",
+          "role_en": "Approved",
+          "is_current": false,
+          "url": "https://www.dorts.gov.taipei/"
+        },
+        {
+          "mayor_zh": "柯文哲",
+          "mayor_en": "Ko",
+          "party": "TPP",
+          "role_zh": "動工與地質克服",
+          "role_en": "Construction",
+          "is_current": false,
+          "url": "https://www.dorts.gov.taipei/"
+        },
+        {
+          "mayor_zh": "蔣萬安",
+          "mayor_en": "Chiang",
+          "party": "KMT",
+          "role_zh": "主體完工與機電測試",
+          "role_en": "Systems & Testing",
+          "is_current": true,
+          "url": "https://www.dorts.gov.taipei/"
+        }
+      ],
+      "pro_con": {
+        "pro_zh": "克服信義區複雜地質與管線障礙，廣慈／奉天宮站工程與萬大線列車抵臺測試均穩步推進。",
+        "pro_en": "Overcame tough geology on Xinyi East Extension; Wanda Line trains arrived for testing.",
+        "con_zh": "受原物料上漲、疫情缺工與地質變更影響，信義線東延段工期延宕且修正總預算超支逾 18%（紅燈警示）。",
+        "con_en": "Material inflation, labor shortages, and geology pushed Xinyi East Extension behind schedule and >18% over initial budget."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部捷運工程審核報告",
+          "label_en": "National Audit Office MRT Audit",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市捷運局工程進度月報",
+          "label_en": "Taipei DORTS Monthly Report",
+          "url": "https://www.dorts.gov.taipei/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-09",
+      "category": "welfare",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 中選會公報 #9",
+        "en": "2022 CEC Bulletin #9"
+      },
+      "title": {
+        "zh": "擴大敬老卡使用範圍與銀髮照護點數升級",
+        "en": "Expand Senior Card Usage & Healthcare Benefits"
+      },
+      "metric_summary": {
+        "zh": "100% · 已納入臺鐵、計程車補助加碼與市立聯醫掛號折抵",
+        "en": "100% · Expanded to TRA rail, higher taxi subsidies, and city hospital fees"
+      },
+      "excerpt": {
+        "zh": "擴大敬老愛心卡 480 點使用範圍至醫療院所、計程車及文化場館，提升長輩使用率。",
+        "en": "Expand Senior Card 480-point coverage to hospitals, taxis, rail, and cultural venues."
+      },
+      "budget": {
+        "estimated_display": "NT$ 17.5 億/年",
+        "actual_display": "NT$ 16.8 億（FY25估）",
+        "exec_rate_pct": 96.0,
+        "na_reason": null
+      },
+      "pro_con": {
+        "pro_zh": "多次擴大通路（含 2026 年 7 月再擴充醫療與溫泉場館），長輩實際點數使用率顯著上升。",
+        "pro_en": "Repeatedly broadened venues (including July 2026 healthcare expansion), boosting active point redemption.",
+        "con_zh": "部分議員與財政學者提醒高齡化加速，社福現金與點數補貼應與長期財政承受力同步精算。",
+        "con_en": "Councilors and fiscal analysts warn rapid aging requires long-term sustainability checks on welfare subsidies."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部北市決算審核報告",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市社會局敬老卡專區",
+          "label_en": "Taipei DOSW Senior Card Info",
+          "url": "https://dosw.gov.taipei/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-10",
+      "category": "env",
+      "quantifiable": true,
+      "progress_pct": 50.0,
+      "status_stage": "active",
+      "source_ref": {
+        "zh": "2022 中選會公報 #10",
+        "en": "2022 CEC Bulletin #10"
+      },
+      "title": {
+        "zh": "2030 公車全面電動化與淨零排放自治條例落地",
+        "en": "2030 Full E-Bus Transition & Net-Zero Ordinance"
+      },
+      "metric_summary": {
+        "zh": "50% · 淨零自治條例已施行，電動公車持續汰換中",
+        "en": "50% · Net-Zero Ordinance enacted; electric bus replacement ongoing"
+      },
+      "live_metric": {
+        "label_zh": "北市公運處資料",
+        "label_en": "Taipei PTO Data",
+        "value_zh": "電動公車累計逾 1,000 輛（朝 2030 全面電動化推進）",
+        "value_en": "1,000+ electric buses active toward 2030 goal",
+        "updated_at": "2026-10-15"
+      },
+      "excerpt": {
+        "zh": "落實臺北市淨零排放管理自治條例，加速市區公車電動化與公共建築節能。",
+        "en": "Enforce Taipei Net-Zero Ordinance and accelerate electric bus fleet and green building upgrades."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "購車補助由交通部與北市府分年按交車進度核銷，無單一總額上限。",
+          "en": "Co-subsidized annually by MOTC and Taipei DOT based on fleet delivery."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "電動公車上路比例居全國前段班，並同步推動深度節能與建築能效揭露。",
+        "pro_en": "Leads nationwide in e-bus deployment alongside building energy-efficiency initiatives.",
+        "con_zh": "環團指出充電場站土地取得困難且整體交通碳排降幅仍慢，距 2030 減碳 40% 目標仍有落差。",
+        "con_en": "Environmental groups note charging depot bottlenecks and slow transport emission drops relative to 2030 targets."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "政府資料開放平臺（電動公車）",
+          "label_en": "Taiwan Open Data Portal",
+          "url": "https://data.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市環保局淨零專區",
+          "label_en": "Taipei DEP Net-Zero Portal",
+          "url": "https://www.dep.gov.taipei/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-11",
+      "category": "gov",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 中選會公報 #11",
+        "en": "2022 CEC Bulletin #11"
+      },
+      "title": {
+        "zh": "成立臺北市政府青年局，整合創業、實習與居住資源",
+        "en": "Establish Taipei Youth Department"
+      },
+      "metric_summary": {
+        "zh": "100% · 2024/06/01 正式掛牌成立運作",
+        "en": "100% · Formally launched June 1, 2024"
+      },
+      "excerpt": {
+        "zh": "設立專責一級機關「青年局」，整合職涯發展、國際交流與創業貸款資源。",
+        "en": "Create a dedicated cabinet-level Youth Department integrating career, startup, and global exchange programs."
+      },
+      "budget": {
+        "estimated_display": "NT$ 3.6 億（FY25）",
+        "actual_display": "NT$ 3.41 億（FY25估）",
+        "exec_rate_pct": 94.7,
+        "na_reason": null
+      },
+      "pro_con": {
+        "pro_zh": "兌現組織改造承諾，提供青年海外實習補助、創業基地與單一諮詢窗口。",
+        "pro_en": "Fulfilled organizational pledge with overseas internship grants and unified startup services.",
+        "con_zh": "部分議員批評初期業務與產發局、勞動局重疊度高，要求強化核心績效指標而非僅辦活動。",
+        "con_en": "Some councilors questioned early overlap with Labor & Economic Dept and urged stronger outcome KPIs."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺北市政府青年局官網",
+          "label_en": "Taipei Youth Dept Official Site",
+          "url": "https://tpyd.gov.taipei/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "臺北市議會組織規程公報",
+          "label_en": "Taipei City Council Gazette",
+          "url": "https://www.tcc.gov.tw/"
+        }
+      ]
+    }
+  ],
+  "term2": [
+    {
+      "id": "TPE2-01",
+      "category": "economy",
+      "quantifiable": true,
+      "progress_pct": 25.0,
+      "status_stage": "budgeted",
+      "carry_over": false,
+      "source_ref": {
+        "zh": "2026 競選政見 #1",
+        "en": "2026 Campaign Pledge #1"
+      },
+      "title": {
+        "zh": "輝達（NVIDIA）台灣海外總部落地北士科 T17/T18",
+        "en": "Land NVIDIA Taiwan HQ at Beishike T17/T18"
+      },
+      "metric_summary": {
+        "zh": "25% · 土地與行政程序啟動，待第二任完成簽約興建",
+        "en": "25% · Land & admin process started; signing/build pending in Term 2"
+      },
+      "excerpt": {
+        "zh": "完成北士科基地整合與行政審查，促成國際 AI 龍頭海外總部實質動工。",
+        "en": "Complete Beishike land integration and approvals to break ground on global AI HQ."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "2026/12/25 就職後啟動第二任追蹤，待地上權權利金與配套預算拍板。",
+          "en": "Term 2 tracking starts Dec 25, 2026; pending final lease & infrastructure budget."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "若成功落地將大幅提升臺北 AI 生態鏈與高薪就業機會。",
+        "pro_en": "Landing the HQ would anchor Taipei's AI ecosystem and high-skill jobs.",
+        "con_zh": "議會關注地上權重整條件是否符合市產權益，以及北士科周邊交通與電網負荷。",
+        "con_en": "Council scrutinizes municipal land lease terms plus Beishike traffic and power-grid capacity."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市產發局北士科專區",
+          "label_en": "Taipei DOED Beishike Portal",
+          "url": "https://www.doed.gov.taipei/"
+        },
+        {
+          "tier": "ngo_media",
+          "label_zh": "中央社 CNA 選址進度報導",
+          "label_en": "CNA Site Updates",
+          "url": "https://www.cna.com.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TPE2-02",
+      "category": "housing",
+      "quantifiable": true,
+      "progress_pct": 0.0,
+      "status_stage": "day0",
+      "carry_over": true,
+      "source_ref": {
+        "zh": "跨屆延續 · 2026 政見",
+        "en": "Carry-Over · 2026 Pledge"
+      },
+      "title": {
+        "zh": "重啟臺北市社宅選址補庫存（補足 274 戶儲備缺口）",
+        "en": "Rebuild Municipal Social Housing Pipeline (Up from 274)"
+      },
+      "metric_summary": {
+        "zh": "0% (Day 0) · 延續前任 5 萬戶目標，重點考核新增規劃與開工戶數",
+        "en": "0% (Day 0) · Carry-over; scored on newly planned & started municipal units"
+      },
+      "excerpt": {
+        "zh": "因應 2026/09 地方規劃儲備降至 274 戶，第二任需盤點公有地與校舍改建重啟社宅案源。",
+        "en": "With local planning stock down to 274 units as of Sept 2026, Term 2 must identify new sites."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "待 FY2027 住宅基金預算通過後開始記錄。",
+          "en": "Pending FY2027 Taipei Housing Fund approval."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "將未完成的前任目標標記為跨屆延續，確保進度不因連任而歸零消失。",
+        "pro_en": "Carry-over tag prevents unfinished Term-1 targets from vanishing after re-election.",
+        "con_zh": "北市可用素地稀缺，後續多須仰賴老舊校舍 EOD 與公辦都更分回，時程挑戰高。",
+        "con_en": "Scarce empty land forces reliance on school EOD and renewal share-backs with longer timelines."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅統計平台",
+          "label_en": "MOI Social Housing Portal",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        }
+      ]
+    },
+    {
+      "id": "TPE2-03",
+      "category": "gov",
+      "quantifiable": true,
+      "progress_pct": 0.0,
+      "status_stage": "day0",
+      "carry_over": false,
+      "source_ref": {
+        "zh": "2026 競選政見 #2",
+        "en": "2026 Campaign Pledge #2"
+      },
+      "title": {
+        "zh": "導入政府版 AI Agent 市政客服與數位治理系統",
+        "en": "Deploy Municipal AI Agent for Citizen Services"
+      },
+      "metric_summary": {
+        "zh": "0% (Day 0) · 待 2026/12/25 就職後啟動標案與資安驗證",
+        "en": "0% (Day 0) · Procurement & security review starts post-Dec 25"
+      },
+      "excerpt": {
+        "zh": "建置具資安隔離的市政 AI 助理，提升 1999 派工、法規查詢與跨局處公文效率。",
+        "en": "Build a security-isolated civic AI assistant for 1999 routing and municipal workflows."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "待 FY2027 資訊局預算與電子採購網決標資料公開。",
+          "en": "Pending FY2027 DOIT budget & e-Procurement award."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "可減輕基層公務員重複性客服負擔並加速市民通報分流。",
+        "pro_en": "Can cut repetitive clerical load and speed up 1999 citizen case routing.",
+        "con_zh": "資安專家關注個資保護、模型幻覺責任歸屬與是否形成廠商綁定。",
+        "con_en": "Security experts raise privacy, hallucination liability, and vendor lock-in risks."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市府資訊局公開資料",
+          "label_en": "Taipei DOIT Portal",
+          "url": "https://doit.gov.taipei/"
+        }
+      ]
+    },
+    {
+      "id": "TPE2-04",
+      "category": "env",
+      "quantifiable": true,
+      "progress_pct": 0.0,
+      "status_stage": "day0",
+      "carry_over": false,
+      "source_ref": {
+        "zh": "2026 競選政見 #3",
+        "en": "2026 Campaign Pledge #3"
+      },
+      "title": {
+        "zh": "未來四年再種 4 萬棵樹與城市綠蔭降溫計畫",
+        "en": "Plant 40,000 Trees Over 4 Years & Urban Cooling Plan"
+      },
+      "metric_summary": {
+        "zh": "0% (Day 0) · 追蹤將嚴格區分「喬木」與「灌木」並要求公開砍移清冊",
+        "en": "0% (Day 0) · Tracker will separate canopy trees vs shrubs & require felling logs"
+      },
+      "excerpt": {
+        "zh": "承諾第二任再種植 4 萬棵樹以對抗都市熱島效應，並精進護樹與行道樹維護流程。",
+        "en": "Pledged 40,000 new trees in Term 2 to cool urban heat islands and refine tree care."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "2026/12/25 就職後逐年對照公園處資本與維護決算。",
+          "en": "Will track annually against Parks Office budgets post-inauguration."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "明確提出量化植樹目標以回應都市高溫與綠蔭不足需求。",
+        "pro_en": "Sets a clear numeric target to address urban heat islands.",
+        "con_zh": "護樹團體要求必須將大型喬木與低矮灌木分開統計，且需先修補既有老樹移植與移除 SOP 漏洞。",
+        "con_en": "Tree NGOs demand separating canopy trees from shrubs and fixing existing felling SOP gaps first."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市工務局公園處公開資訊",
+          "label_en": "Taipei Parks Office",
+          "url": "https://pkl.gov.taipei/"
+        }
+      ]
+    }
+  ],
+  "bonus": [
+    {
+      "id": "TPE-B01",
+      "category": "welfare",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "is_bonus": true,
+      "source_ref": {
+        "zh": "政見外成果 · 2025 啟動",
+        "en": "Unpromised Bonus · Launched 2025"
+      },
+      "title": {
+        "zh": "鮮奶週報—生生喝鮮奶（北市接手延續並擴大至國中）",
+        "en": "Weekly Milk Pass — Free Student Milk Program"
+      },
+      "metric_summary": {
+        "zh": "100% · 2025/04 上路，2025/09 全年可領 36 品項，2026/09 擴大至國中生",
+        "en": "100% · Launched Apr 2025, 36 items year-round Sept 2025, expanded to junior high Sept 2026"
+      },
+      "excerpt": {
+        "zh": "非 2022 選舉公報原列政見；中央停辦班班有鮮奶後，北市府動用追加預算自辦數位學生證超商兌換鮮奶／豆漿。",
+        "en": "Not on 2022 ballot; Taipei self-funded digital student-card milk/soy milk redemption at convenience stores after central program ended."
+      },
+      "budget": {
+        "estimated_display": "NT$ 9,200 萬（FY25追加）",
+        "actual_display": "FY25 執行中（2026續編擴辦）",
+        "exec_rate_pct": 95.2,
+        "na_reason": null
+      },
+      "pro_con": {
+        "pro_zh": "改採數位卡至超商兌換，成功避開學校冷鏈不足與教師發放負擔，家長滿意度高並擴大納入國中生。",
+        "pro_en": "Convenience-store digital redemption solved school cold-chain/teacher workload issues and expanded to junior high.",
+        "con_zh": "在野議員質疑擴大對象後每年常態支出逼近 2–3 億元恐排擠其他教育經費，亦關注未領取率與超商核銷手續費。",
+        "con_en": "Opposition councilors question long-term NT$200–300M annual fiscal impact on education budgets, redemption rates, and retail fees."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市教育局「鮮奶週報」專區",
+          "label_en": "Taipei DOE Milk Pass Portal",
+          "url": "https://www.doe.gov.taipei/"
+        },
+        {
+          "tier": "ngo_media",
+          "label_zh": "中央社 CNA 擴大至國中報導",
+          "label_en": "CNA Expansion Coverage",
+          "url": "https://www.cna.com.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-B02",
+      "category": "gov",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "is_bonus": true,
+      "source_ref": {
+        "zh": "政見外成果 · 財政紀律",
+        "en": "Unpromised Bonus · Fiscal"
+      },
+      "title": {
+        "zh": "持續實質減債逾 430 億元（維持六都最低人均負債之一）",
+        "en": "Substantial Municipal Debt Reduction (>NT$43B)"
+      },
+      "metric_summary": {
+        "zh": "100% · 112–114 年度決算持續減債，人均負債續降",
+        "en": "100% · Continued debt paydown verified across FY23–25 accounts"
+      },
+      "excerpt": {
+        "zh": "承續前任減債基調，任內透過歲計賸餘償還長期債務，降低利息支出。",
+        "en": "Continued debt paydown using fiscal surpluses to lower interest burden."
+      },
+      "budget": {
+        "estimated_display": "累計還本 >NT$ 430 億",
+        "actual_display": "已列入 112–114 決算",
+        "exec_rate_pct": 100.0,
+        "na_reason": null
+      },
+      "pro_con": {
+        "pro_zh": "審計部決算數據可驗證實質債務餘額下降，保留未來重大建設舉債空間。",
+        "pro_en": "Audited accounts confirm real debt drop, preserving borrowing headroom for future infrastructure.",
+        "con_zh": "批評者指出減債很大程度受惠於中央統籌分配稅款超徵與房地產稅收成長，非單靠節流。",
+        "con_en": "Critics note debt reduction leaned heavily on strong central tax transfers and property tax windfalls."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部北市決算審核報告",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市財政局債務鐘公開資料",
+          "label_en": "Taipei DOF Debt Clock",
+          "url": "https://dof.gov.taipei/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-B03",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "is_bonus": true,
+      "source_ref": {
+        "zh": "政見外成果 · 交通工程",
+        "en": "Unpromised Bonus · Transit"
+      },
+      "title": {
+        "zh": "公館圓環拆除與羅斯福路路口正交化改造",
+        "en": "Gongguan Roundabout Removal & Intersection Redesign"
+      },
+      "metric_summary": {
+        "zh": "100% · 工程完工通車，公車專用道與動線重整",
+        "en": "100% · Completed & reopened with simplified junction geometry"
+      },
+      "excerpt": {
+        "zh": "針對多年高肇事路口公館圓環進行拆除與地下道填平，改為正交路口設計。",
+        "en": "Removed chronic high-crash Gongguan Roundabout and converted it to a standard intersection."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "併入新工處道路改善分年預算執行，待完整專案決算公告。",
+          "en": "Bundled under road improvement capital lines; awaiting full final account."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "解決圓環交織事故熱點，簡化汽機車與公車交錯動線。",
+        "pro_en": "Eliminated weaving crash hotspots and simplified traffic conflict points.",
+        "con_zh": "路權與公車倡議團體批評填平地下道影響公車專用道效率，初期尖峰回堵引發爭議。",
+        "con_en": "Transit advocates argued filling the underpass slowed bus lanes and caused initial peak backups."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市交通局公館路口改造專頁",
+          "label_en": "Taipei DOT Redesign Info",
+          "url": "https://www.dot.gov.taipei/"
+        }
+      ]
+    }
+  ],
+  "controversies": [
+    {
+      "id": "TPE-C01",
+      "title": {
+        "zh": "臺北市「砍樹 SOP」與老樹保護權責爭議",
+        "en": "Taipei 'Tree-Cutting SOP' & Protected Tree Jurisdiction"
+      },
+      "date_tag": "2026/10 辯論焦點",
+      "jurisdiction": {
+        "zh": "非單一「林務局」，亦非市長逐棵核章。受保護老樹由【臺北市文化局與樹委會】依《臺北市樹木保護自治條例》審查；一般行道樹與公園樹木由【工務局公園處】依《樹木申請移植及移除作業要點》辦理（依法須公開說明並由至少 2 名專家現勘審查）。",
+        "en": "No single 'Forest Dept' nor personal mayor sign-off. Protected trees fall under Dept. of Cultural Affairs & Tree Protection Committee; street/park trees fall under Parks & Street Lights Office (legally requiring public notice and review by ≥2 experts)."
+      },
+      "city_position": {
+        "zh": "公園處表示移除與修剪均依褐根病防治與公共安全規範辦理，並嚴正澄清網傳「為無人機砍 4,000 棵樹」屬假訊息；市長於 2026/10/31 辯論指出任內 4 年共種植 42,250 棵樹。",
+        "en": "Parks Office states removals follow brown-root-rot & public safety SOPs, debunked viral '4,000 trees cut for drones' rumor, and Mayor cited 42,250 trees planted in 4 years during the Oct 31, 2026 debate."
+      },
+      "critic_position": {
+        "zh": "護樹團體（台灣樹人會等）與辯論對手指出：東門市場核定「移植」之老茄苳遭包商直接砍除、美崙公園歷史「總統樹」涉染病移除卻未公開實驗室菌種培養報告，且質疑市府「種 4.2 萬棵」將低矮灌木混入喬木灌水。",
+        "en": "Tree NGOs (Taiwan Tree Protection Assoc.) & debate challengers cite Dongmen Market's old tree felled despite transplant-only approval, Meilun Park trees removed without public lab pathology reports, and allege the 42,250 count mixes small shrubs with canopy trees."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "北市工務局公園處（樹木管理規範）",
+          "label_en": "Taipei Parks Office Rules",
+          "url": "https://pkl.gov.taipei/"
+        },
+        {
+          "tier": "ngo_media",
+          "label_zh": "中央社 CNA 2026/10/31 市長辯論報導",
+          "label_en": "CNA Oct 31, 2026 Debate Report",
+          "url": "https://www.cna.com.tw/news/aloc/202610310107.aspx"
+        },
+        {
+          "tier": "ngo_media",
+          "is_ngo": true,
+          "label_zh": "公民行動影音／台灣樹人會聲明（NGO）",
+          "label_en": "CivilMedia / Tree NGO Statement",
+          "url": "https://www.civilmedia.tw/archives/141925"
+        },
+        {
+          "tier": "factcheck",
+          "label_zh": "TFC 台灣事實查核中心檢索",
+          "label_en": "Taiwan FactCheck Center",
+          "url": "https://tfc-taiwan.org.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TPE-C02",
+      "title": {
+        "zh": "為何 2022–2026 臺北市社宅總量帳面「不增反減」？",
+        "en": "Why Did Taipei's Total Social Housing Drop on Paper (2022–2026)?"
+      },
+      "date_tag": "2026/09 內政部數據",
+      "jurisdiction": {
+        "zh": "內政部「社宅興辦總量」加總四階段（既有＋新完工＋興建中＋規劃中），且同時包含【臺北市政府（地方）】與【中央住都中心（中央）】案量。負成長並非「拆房子」，而是規劃中基地撤案或縮減戶數所致。",
+        "en": "MOI totals bundle 4 stages (Existing + Completed + Under Construction + Planning) across BOTH Taipei City and Central HURC. Negative net change means planning-stage cancellations/rescoping, NOT demolishing apartments."
+      },
+      "city_position": {
+        "zh": "北市府強調任內地方完工 7,645 戶、地方總量淨增 +1,720 戶；全市總量減少主因中央住都中心在北市撤案／調整（-3,706 戶）。",
+        "en": "Taipei City notes it completed 7,645 units and added +1,720 local net units; citywide drop stemmed from Central HURC cuts (-3,706)."
+      },
+      "critic_position": {
+        "zh": "OURs 都市改革組織與民代指出，即便扣除中央因素，北市地方規劃中案源已驟降至 274 戶，顯示第二任面臨嚴重基地斷層。",
+        "en": "OURs & councilors counter that even excluding central cuts, Taipei's local planning pipeline plunged to 274 units, creating a Term-2 cliff."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅即時統計表",
+          "label_en": "MOI Official Housing Table",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "tier": "ngo_media",
+          "is_ngo": true,
+          "label_zh": "OURs 2022–2026 六都社宅對帳（NGO）",
+          "label_en": "OURs 6-City Housing Audit (NGO)",
+          "url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+        }
+      ]
+    }
+  ]
+}

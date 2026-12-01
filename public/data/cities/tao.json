@@ -1,0 +1,245 @@
+{
+  "id": "tao",
+  "code": "TAO",
+  "name": {
+    "zh": "桃園市",
+    "en": "Taoyuan"
+  },
+  "short_mayor": {
+    "zh": "張善政（連任）",
+    "en": "Chang (Re-elected)"
+  },
+  "transition_type": "reelected",
+  "term1_mayor": {
+    "zh": "張善政",
+    "en": "Chang San-cheng",
+    "party": "KMT"
+  },
+  "term2_mayor": {
+    "zh": "張善政",
+    "en": "Chang San-cheng",
+    "party": "KMT"
+  },
+  "fiscal_highlight": {
+    "zh": "社宅總量達標（地方+2,397／中央+4,627）；國中小免費午餐落地",
+    "en": "Housing Goal Met (Local +2,397 / Central +4,627); Free School Lunch Active"
+  },
+  "term1": [
+    {
+      "id": "TAO-01",
+      "category": "welfare",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 中選會公報 #1",
+        "en": "2022 CEC Bulletin #1"
+      },
+      "title": {
+        "zh": "公私立國中小學全面免費營養午餐",
+        "en": "Free School Lunches for All Elementary & Junior High Students"
+      },
+      "metric_summary": {
+        "zh": "100% · 2023/02 正式上路，惠及逾 19 萬名學童",
+        "en": "100% · Active since Feb 2023 covering 190,000+ students"
+      },
+      "excerpt": {
+        "zh": "推動桃園市公私立國中小全面免費營養午餐，並同步提升有機蔬菜與食材品質。",
+        "en": "Provide universal free lunches for Taoyuan primary/junior high students with quality controls."
+      },
+      "budget": {
+        "estimated_display": "NT$ 16 億/年",
+        "actual_display": "NT$ 15.8 億（FY24）",
+        "exec_rate_pct": 98.8,
+        "na_reason": null
+      },
+      "pro_con": {
+        "pro_zh": "上任兩個月內即火速兌現，六都率先全面實施免費營養午餐，減輕雙薪家長負擔。",
+        "pro_en": "Implemented within 2 months of taking office, easing family expenses across 190k+ students.",
+        "con_zh": "在野與教育界提醒每年約 16 億元常態經費應避免排擠校舍修繕，並須嚴格把關團膳物價上漲下的菜色品質。",
+        "con_en": "Critics watch annual ~NT$1.6B cost against school repair funds and urge strict meal-quality monitoring amid inflation."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "審計部桃園決算審核",
+          "label_en": "National Audit Office Report",
+          "url": "https://auditreport.audit.gov.tw/"
+        },
+        {
+          "tier": "municipal_gov",
+          "label_zh": "桃園市政府教育局專區",
+          "label_en": "Taoyuan DOE Portal",
+          "url": "https://www.tyc.edu.tw/"
+        }
+      ]
+    },
+    {
+      "id": "TAO-02",
+      "category": "housing",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 社宅目標 1.3 萬戶",
+        "en": "2022 Target: 13,000 Units"
+      },
+      "title": {
+        "zh": "桃園社會住宅朝 1.3 萬戶目標推進",
+        "en": "Taoyuan Social Housing 13,000-Unit Target"
+      },
+      "metric_summary": {
+        "zh": "19,961 / 13,000 戶（153.5% · 地方 +2,397 · 中央 +4,627）",
+        "en": "19,961 / 13,000 units (153.5% · Local +2,397 · Central +4,627)"
+      },
+      "excerpt": {
+        "zh": "持續興辦桃園社會住宅，配合航空城與重劃區提供青年與弱勢安居空間。",
+        "en": "Expand Taoyuan social housing across redevelopment zones and Aerotropolis."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "由桃園住宅基金與中央住都中心分案執行，無單一總資本上限。",
+          "en": "Funded per project by Taoyuan Housing Fund and Central HURC."
+        }
+      },
+      "pro_con": {
+        "pro_zh": "地方與中央雙雙正成長，為六都中少數地方自建與中央協力同時推進且留有規劃庫存之城市。",
+        "pro_en": "One of few cities achieving strong positive growth from both local (+2,397) and central (+4,627) builds.",
+        "con_zh": "民團指出總量多數增幅仍由中央貢獻，地方下屆儲備仍須持續補案。",
+        "con_en": "NGOs note central government drove the larger share of growth and urge continued municipal siting."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "內政部社宅統計平台",
+          "label_en": "MOI Housing Portal",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/B5010?mode=7"
+        },
+        {
+          "tier": "ngo_media",
+          "is_ngo": true,
+          "label_zh": "OURs 六都社宅對帳（NGO）",
+          "label_en": "OURs 6-City Audit (NGO)",
+          "url": "https://ours.org.tw/2026/10/19/2022-2026-social-housing-mayors-performance/"
+        }
+      ]
+    },
+    {
+      "id": "TAO-03",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 100.0,
+      "status_stage": "done",
+      "source_ref": {
+        "zh": "2022 中選會公報 #3",
+        "en": "2022 CEC Bulletin #3"
+      },
+      "title": {
+        "zh": "基北北桃 1200 通勤月票（TPASS）上路",
+        "en": "Keelung–Taipei–Taoyuan NT$1,200 TPASS Monthly Pass"
+      },
+      "metric_summary": {
+        "zh": "100% · 2023/07 正式上路，中央與四市共同補貼",
+        "en": "100% · Launched July 2023 via central + 4-city co-funding"
+      },
+      "excerpt": {
+        "zh": "推動跨縣市 1200 通勤月票，整合機捷、臺鐵、國道客運與市區公車。",
+        "en": "Launch NT$1,200 regional transit pass covering Airport MRT, TRA, intercity buses, and local buses."
+      },
+      "budget": {
+        "estimated_display": "中央+四市分擔",
+        "actual_display": "穩定核銷中",
+        "exec_rate_pct": 96.5,
+        "na_reason": null
+      },
+      "pro_con": {
+        "pro_zh": "大幅降低桃園跨北北桃通勤族交通費，並顯著拉升機場捷運運量。",
+        "pro_en": "Sharply cut daily costs for Taoyuan commuters and boosted Airport MRT ridership.",
+        "con_zh": "為中央特別預算與四市共同推動成果，2026 後常態財源分攤比例仍待中央與地方續協商。",
+        "con_en": "Joint central-local effort; long-term post-2026 funding split requires ongoing central-local negotiation."
+      },
+      "sources": [
+        {
+          "tier": "central_audit",
+          "label_zh": "交通部 TPASS 公開資訊",
+          "label_en": "MOTC TPASS Portal",
+          "url": "https://tpass.thb.gov.tw/"
+        }
+      ]
+    }
+  ],
+  "term2": [
+    {
+      "id": "TAO2-01",
+      "category": "transit",
+      "quantifiable": true,
+      "progress_pct": 50.0,
+      "status_stage": "active",
+      "carry_over": true,
+      "source_ref": {
+        "zh": "跨屆延續 · 2026 政見",
+        "en": "Carry-Over · 2026 Pledge"
+      },
+      "title": {
+        "zh": "桃園捷運綠線北段優先通車與鐵路地下化推進",
+        "en": "Taoyuan MRT Green Line North Launch & Rail Undergrounding"
+      },
+      "metric_summary": {
+        "zh": "50% · 綠線列車測試與分段通車列為第二任核心考核",
+        "en": "50% · Green Line train testing & phased opening tracked in Term 2"
+      },
+      "excerpt": {
+        "zh": "加速桃園捷運綠線分段通車，並持續推進桃園鐵路地下化土建標案。",
+        "en": "Deliver phased opening of MRT Green Line and advance Taoyuan rail undergrounding."
+      },
+      "budget": {
+        "estimated_display": null,
+        "actual_display": null,
+        "exec_rate_pct": null,
+        "na_reason": {
+          "zh": "跨期重大交通工程，待 FY2027 特別與資本預算更新。",
+          "en": "Multi-year transit project; awaiting FY2027 budget updates."
+        }
+      },
+      "relay_timeline": [
+        {
+          "mayor_zh": "鄭文燦",
+          "mayor_en": "Cheng",
+          "party": "DPP",
+          "role_zh": "核定動工",
+          "role_en": "Approved & Started",
+          "is_current": false,
+          "url": "https://dorts.tycg.gov.tw/"
+        },
+        {
+          "mayor_zh": "張善政",
+          "mayor_en": "Chang",
+          "party": "KMT",
+          "role_zh": "分段通車推進",
+          "role_en": "Phased Opening",
+          "is_current": true,
+          "url": "https://dorts.tycg.gov.tw/"
+        }
+      ],
+      "pro_con": {
+        "pro_zh": "綠線高架段與列車進度明確，有望成為桃園首條自建都會捷運線。",
+        "pro_en": "Elevated sections and train deliveries position Green Line as Taoyuan's first municipal MRT.",
+        "con_zh": "鐵路地下化因物價上漲與多次流標導致總經費攀升與期程壓力。",
+        "con_en": "Rail undergrounding faces inflation-driven cost escalations and bid delays."
+      },
+      "sources": [
+        {
+          "tier": "municipal_gov",
+          "label_zh": "桃園捷運工程局進度",
+          "label_en": "Taoyuan DORTS",
+          "url": "https://dorts.tycg.gov.tw/"
+        }
+      ]
+    }
+  ],
+  "bonus": [],
+  "controversies": []
+}

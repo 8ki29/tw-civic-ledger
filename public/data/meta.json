@@ -1,0 +1,74 @@
+{
+  "version": "2.2.0",
+  "updated_at": "2026-12-01",
+  "transition_label": {
+    "zh": "2026/12/01 · 2026九合一選後交接期（12/25 就職）",
+    "en": "2026-12-01 · Post-Election Transition (Inauguration Dec 25)"
+  },
+  "budget_thresholds": {
+    "low_exec_max": 70,
+    "healthy_min": 85,
+    "healthy_max": 100,
+    "slight_over_max": 110
+  },
+  "party_colors": {
+    "KMT": {
+      "hex": "#1d4ed8",
+      "zh": "中國國民黨",
+      "en": "KMT"
+    },
+    "DPP": {
+      "hex": "#15803d",
+      "zh": "民主進步黨",
+      "en": "DPP"
+    },
+    "TPP": {
+      "hex": "#0d9488",
+      "zh": "台灣民眾黨",
+      "en": "TPP"
+    },
+    "IND": {
+      "hex": "#64748b",
+      "zh": "無黨籍",
+      "en": "IND"
+    }
+  },
+  "categories": [
+    {
+      "id": "all",
+      "zh": "全部領域",
+      "en": "All"
+    },
+    {
+      "id": "transit",
+      "zh": "交通建設",
+      "en": "Transit"
+    },
+    {
+      "id": "housing",
+      "zh": "居住都更",
+      "en": "Housing"
+    },
+    {
+      "id": "welfare",
+      "zh": "育兒社福",
+      "en": "Welfare"
+    },
+    {
+      "id": "economy",
+      "zh": "產業場館",
+      "en": "Economy"
+    },
+    {
+      "id": "env",
+      "zh": "永續環境",
+      "en": "Environment"
+    },
+    {
+      "id": "gov",
+      "zh": "財政治理",
+      "en": "Governance"
+    }
+  ],
+  "exported_at": "2026-12-01T03:17:08Z"
+}
