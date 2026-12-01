@@ -1112,3 +1112,97 @@ body {
   .city-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .map-quick-grid { grid-template-columns: 1fr; }
 }
+
+/* === v2.2.3 頁尾法務宣告與關於／聯絡／下架頁面 === */
+.footer-legal-col {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.footer-attrib {
+  font-size: 0.72rem;
+  color: var(--text-faint);
+  opacity: 0.9;
+}
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.footer-link-btn {
+  padding: 5px 10px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--text);
+  font-size: 0.76rem;
+  font-weight: 600;
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+.footer-link-btn:hover {
+  border-color: var(--border-strong);
+  background: var(--surface);
+}
+
+.info-top-bar { margin-bottom: 12px; }
+.info-hero { margin-bottom: 16px; }
+.info-hero h2 { margin: 0 0 4px; font-size: 1.3rem; }
+.info-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+  margin-bottom: 14px;
+}
+.info-card h3 { margin: 0 0 10px; font-size: 1.05rem; }
+.info-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+.info-list strong { color: var(--text); }
+
+.info-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.contact-box {
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.contact-box.takedown {
+  background: var(--exec-warn-bg);
+  border-color: var(--exec-warn-border);
+}
+.contact-box h4 { margin: 0; font-size: 0.94rem; }
+.contact-actions {
+  margin-top: auto;
+  padding-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.link-btn {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+@media (max-width: 720px) {
+  .info-contact-grid { grid-template-columns: 1fr; }
+}

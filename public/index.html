@@ -6,6 +6,7 @@
   <title>政見對帳單 CivicLedger v2.2 — 臺灣六都施政追蹤</title>
   <link rel="stylesheet" href="./styles.css" />
   <script src="./map_view.js" defer></script>
+  <script src="./info_view.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
@@ -103,6 +104,10 @@
       <div id="compare-chart" class="compare-chart-card"></div>
       <div id="compare-table-wrap" class="compare-table-card"></div>
     </section>
+
+    <!-- 關於、授權致謝、法律免責與聯絡／下架視圖 -->
+    <section id="info-view" class="hidden">
+    </section>
   </main>
 
   <!-- 爬蟲資安架構 & 即時開放資料測試視窗 -->
@@ -158,8 +163,17 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span id="footer-left">政見對帳單 CivicLedger v2.2 · 純靜態 JSON 開源公民對帳工具</span>
-      <span id="footer-right">Show Receipts, Let Citizens Think · Honest N/A · Zero Spin</span>
+      <div class="footer-legal-col">
+        <span id="footer-left">政見對帳單 CivicLedger v2.2 · 獨立無黨派開源公民對帳工具（非政府機關）</span>
+        <span id="footer-attrib" class="footer-attrib">
+          開放資料依《政府資料開放授權條款-第1版》引用自環境部、內政部、中選會、審計部及各市府，各機關不對本站整理負連帶責任。
+        </span>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" data-open-info="legal" id="btn-footer-legal">⚖️ 免責與資料授權</button>
+        <button type="button" class="footer-link-btn" data-open-info="contact" id="btn-footer-contact">✉️ 聯絡・下架・建議</button>
+        <a class="footer-link-btn" href="https://github.com/8ki29/tw-civic-ledger" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
     </div>
   </footer>
 </body>

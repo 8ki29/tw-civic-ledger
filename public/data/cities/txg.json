@@ -601,8 +601,8 @@
       },
       "latest_update": {
         "date": "2026/12",
-        "zh": "環境部測站長期 PM2.5 均值呈改善趨勢，並可於 .env 填入免費環境部 Key 每日自動同步臺中各測站即時 AQI。",
-        "en": "MOENV long-term PM2.5 averages improved; supports daily auto-sync of Taichung AQI via free MOENV API key.",
+        "zh": "環境部臺中測站長期 PM2.5 均值呈改善趨勢，本站每日自動同步環境部公開測站數據。",
+        "en": "MOENV long-term PM2.5 averages improved; The site updates daily to sync MOENV's public data.",
         "url": "https://airtw.moenv.gov.tw/"
       },
       "excerpt": {
@@ -641,8 +641,8 @@
       "live_metric": {
         "label_zh": "環境部臺中 6 測站即時空品",
         "label_en": "MOENV Taichung (6 Stations)",
-        "value_zh": "AQI 均值 78.5 / PM2.5 均值 21.2 μg/m³",
-        "value_en": "Avg AQI 78.5 / PM2.5 avg 21.2 μg/m³",
+        "value_zh": "AQI 均值 78.7 / PM2.5 均值 23.3 μg/m³",
+        "value_en": "Avg AQI 78.7 / PM2.5 avg 23.3 μg/m³",
         "updated_at": "2026-12-01"
       }
     },

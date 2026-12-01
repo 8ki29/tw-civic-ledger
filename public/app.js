@@ -121,6 +121,9 @@
       footerLeft: "政見對帳單 CivicLedger v2.2 · 純靜態 JSON 開源公民對帳工具",
       ngoTooltip: "民間倡議團體資料（可能帶倡議立場，僅供脈絡參考，不影響量化分數）",
       municipalPrefix: "[市府] ",
+      footerAttrib: "Open data attributed under Taiwan OGDL 1.0 (MOENV, MOI, CEC, NAO & Municipal DOTs). Source agencies bear no liability for this site.",
+      footerLegalBtn: "⚖️ Legal & Open Data",
+      footerContactBtn: "✉️ Contact / Takedown / Suggest",
     },
     en: {
       brandTitle: "CivicLedger",
@@ -238,6 +241,9 @@
       footerLeft: "CivicLedger v2.2 · Open-Source Static JSON Civic Audit",
       ngoTooltip: "Civic advocacy NGO (context only; does not change quantitative score)",
       municipalPrefix: "[City] ",
+      footerAttrib: "Open data attributed under Taiwan OGDL 1.0 (MOENV, MOI, CEC, NAO & Municipal DOTs). Source agencies bear no liability for this site.",
+      footerLegalBtn: "⚖️ Legal & Open Data",
+      footerContactBtn: "✉️ Contact / Takedown / Suggest",
     },
   };
 
@@ -367,6 +373,9 @@
     $("live-intro").textContent = dict.liveIntro;
     $("btn-fetch-youbike").textContent = dict.btnFetchYoubike;
     $("footer-left").textContent = dict.footerLeft;
+    if ($("footer-attrib")) $("footer-attrib").textContent = dict.footerAttrib;
+    if ($("btn-footer-legal")) $("btn-footer-legal").textContent = dict.footerLegalBtn;
+    if ($("btn-footer-contact")) $("btn-footer-contact").textContent = dict.footerContactBtn;
   }
 
   /* ---------- 7-Column City Switcher Bar (No Vote %, Never Clips Kaohsiung) ---------- */
@@ -987,6 +996,7 @@
   const mapEl = $("map-view");
   const cityEl = $("city-view");
   const cmpEl = $("compare-view");
+  const infoEl = $("info-view");
 
   if (state.activeView === "map") {
     cityEl.classList.add("hidden");
@@ -1023,6 +1033,26 @@
   }
 
   mapEl.classList.add("hidden");
+
+  if (state.activeView === "info") {
+    mapEl.classList.add("hidden");
+    cityEl.classList.add("hidden");
+    cmpEl.classList.add("hidden");
+    infoEl.classList.remove("hidden");
+    if (window.CivicInfoView) {
+      window.CivicInfoView.render({
+        container: infoEl,
+        lang: state.lang,
+        onBack: () => {
+          state.activeView = "map";
+          render();
+        },
+      });
+    }
+    return;
+  }
+
+  infoEl.classList.add("hidden");
 
   if (state.activeView === "compare") {
     cityEl.classList.add("hidden");
@@ -1172,7 +1202,7 @@
 
     $("global-search").addEventListener("input", (e) => {
       state.searchQuery = e.target.value;
-      if (state.activeView !== "compare" && state.activeView !== "map") render();
+      if (state.activeView !== "compare" && state.activeView !== "map" && state.activeView !== "info") render();
     });
 
     $("btn-lang").addEventListener("click", () => {
@@ -1210,6 +1240,20 @@
     $("btn-fetch-youbike").addEventListener("click", handleLiveYoubikeFetch);
 
     document.querySelector(".brand-group")?.addEventListener("click", () => { state.activeView = "map"; render(); });
+
+    document.querySelectorAll("[data-open-info]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const focus = btn.dataset.openInfo;
+        state.activeView = "info";
+        render().then(() => {
+          if (focus === "contact") {
+            $("info-contact-anchor")?.scrollIntoView({ behavior: "smooth" });
+          } else {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        });
+      });
+    });
   }
 
   /* ---------- Bootstrap ---------- */
