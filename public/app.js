@@ -12,6 +12,9 @@
       searchPlaceholder: "搜尋政見、鮮奶、砍樹、社宅...",
       btnModal: "📡 爬蟲架構 & 即時測試",
       btnLang: "EN",
+      activeView: "map",
+      mapColorMode: "completion",
+      mapHoverId: null,
       compareTab: "六都比較",
       compareSub: "社宅排行對帳",
       loading: "正在讀取公開對帳資料...",
@@ -126,6 +129,9 @@
       searchPlaceholder: "Search pledges, milk, trees, housing...",
       btnModal: "📡 Scraper & Live API",
       btnLang: "繁中",
+      activeView: "map",
+      mapColorMode: "completion",
+      mapHoverId: null,
       compareTab: "6-City Rank",
       compareSub: "Housing Audit",
       loading: "Loading open civic ledger data...",
@@ -402,7 +408,15 @@
         <span class="city-pill-sub">${escapeHtml(dict.compareSub)}</span>
       </button>
     `;
-
+    const mapActive = state.activeView === "map";
+    const mapHtml = `
+      <button type="button" class="city-pill ${mapActive ? "active" : ""}" data-city="map">
+        <div class="city-pill-top">
+          <span class="city-pill-name">🗺️ ${escapeHtml(dict.mapTab)}</span>
+        </div>
+        <span class="city-pill-sub">${escapeHtml(dict.mapSub)}</span>
+      </button>
+    `;
     bar.innerHTML = cityHtml + compareHtml;
   }
 
@@ -967,28 +981,68 @@
 
   /* ---------- Main Render Orchestrator ---------- */
   async function render() {
-    syncStaticLabels();
-    renderCityBar();
+  syncStaticLabels();
+  renderCityBar();
 
-    if (state.activeView === "compare") {
-      $("city-view").classList.add("hidden");
-      $("compare-view").classList.remove("hidden");
-      renderCompareView();
-      return;
+  const mapEl = $("map-view");
+  const cityEl = $("city-view");
+  const cmpEl = $("compare-view");
+
+  if (state.activeView === "map") {
+    cityEl.classList.add("hidden");
+    cmpEl.classList.add("hidden");
+    mapEl.classList.remove("hidden");
+    if (window.CivicMapView) {
+      window.CivicMapView.render({
+        container: mapEl,
+        summary: state.summary,
+        lang: state.lang,
+        theme: state.theme,
+        colorMode: state.mapColorMode,
+        hoverId: state.mapHoverId,
+        onSelectCity: (cid) => {
+          state.activeView = cid;
+          state.activeCategory = "all";
+          render();
+        },
+        onChangeMode: (mode) => {
+          state.mapColorMode = mode;
+          render();
+        },
+        onHover: (id) => {
+          state.mapHoverId = id;
+          render();
+        },
+        onOpenCompare: () => {
+          state.activeView = "compare";
+          render();
+        },
+      });
     }
-
-    $("compare-view").classList.add("hidden");
-    $("city-view").classList.remove("hidden");
-
-    try {
-      const city = await loadCity(state.activeView);
-      renderCityHero(city);
-      renderSubTabs(city);
-      renderCityCards(city);
-    } catch (err) {
-      showError(`${t().loadError} (${err.message})`);
-    }
+    return;
   }
+
+  mapEl.classList.add("hidden");
+
+  if (state.activeView === "compare") {
+    cityEl.classList.add("hidden");
+    cmpEl.classList.remove("hidden");
+    renderCompareView();
+    return;
+  }
+
+  cmpEl.classList.add("hidden");
+  cityEl.classList.remove("hidden");
+
+  try {
+    const city = await loadCity(state.activeView);
+    renderCityHero(city);
+    renderSubTabs(city);
+    renderCityCards(city);
+  } catch (err) {
+    showError(`${t().loadError} (${err.message})`);
+  }
+}
 
   function showError(msg) {
     $("loading-state").classList.add("hidden");
@@ -1118,7 +1172,7 @@
 
     $("global-search").addEventListener("input", (e) => {
       state.searchQuery = e.target.value;
-      if (state.activeView !== "compare") render();
+      if (state.activeView !== "compare" && state.activeView !== "map") render();
     });
 
     $("btn-lang").addEventListener("click", () => {
@@ -1153,6 +1207,8 @@
     });
 
     $("btn-fetch-youbike").addEventListener("click", handleLiveYoubikeFetch);
+
+    document.querySelector(".brand-group")?.addEventListener("click", () => { state.activeView = "map"; render(); });
   }
 
   /* ---------- Bootstrap ---------- */
