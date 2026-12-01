@@ -2,15 +2,11 @@
 (() => {
   "use strict";
 
-  const YOUBIKE_API =
-    "https://tcgbusfs.blob.core.windows.net/dotapp/youbike/v2/youbike_immediate.json";
-
   const I18N = {
     zh: {
       brandTitle: "政見對帳單 CivicLedger",
       brandSubtitle: "看證據，讓民眾自己判斷 · 臺灣六都施政與預算公開對帳",
       searchPlaceholder: "搜尋政見、鮮奶、砍樹、社宅...",
-      btnModal: "📡 爬蟲架構 & 即時測試",
       btnLang: "EN",
       mapTab: "全臺地圖",
       mapSub: "2.5D 縣市選擇",
@@ -108,16 +104,6 @@
         "查證文件",
       ],
       units: "戶",
-      modalHeading: "Push-Only 爬蟲架構與即時資料驗證",
-      mtabArch: "🔒 資安與拆檔架構",
-      mtabLive: "📡 即時 API 抓取測試",
-      archIntro:
-        "本站採用單向推送（Push-Only）靜態架構：Linux 主機不開對外 Port，爬蟲先寫入私有 SQLite 資料庫保留歷史紀錄，再匯出純靜態 JSON 推上 Cloudflare Pages。",
-      liveIntro:
-        "可直接向臺北市交通局 YouBike 2.0 官方開放資料端點發起即時請求，驗證並更新臺北「YouBike 前 30 分鐘免費」卡片上的即時站數。",
-      btnFetchYoubike: "🚲 即時抓取臺北 YouBike 2.0 開放資料",
-      youbikeFetching: "正在向臺北市交通局開放資料端點請求最新 JSON...",
-      youbikeUpdated: "即時驗證成功！已同步更新臺北市 TPE-06 卡片。",
       footerLeft: "政見對帳單 CivicLedger v2.2 · 純靜態 JSON 開源公民對帳工具",
       ngoTooltip: "民間倡議團體資料（可能帶倡議立場，僅供脈絡參考，不影響量化分數）",
       municipalPrefix: "[市府] ",
@@ -128,7 +114,6 @@
       brandTitle: "CivicLedger",
       brandSubtitle: "Show Receipts, Let Citizens Think · Taiwan 6-City Policy & Budget Audit",
       searchPlaceholder: "Search pledges, milk, trees, housing...",
-      btnModal: "📡 Scraper & Live API",
       btnLang: "繁中",
       mapTab: "TW Map",
       mapSub: "2.5D Selector",
@@ -227,16 +212,6 @@
         "Proof",
       ],
       units: "units",
-      modalHeading: "Push-Only Scraper Architecture & Live API Test",
-      mtabArch: "🔒 Security & Split JSON",
-      mtabLive: "📡 Live API Fetch Test",
-      archIntro:
-        "Push-Only Static Edge architecture: Zero open inbound ports on Linux. Scrapers update private SQLite for history, then export split static JSON to Cloudflare Pages.",
-      liveIntro:
-        "Test fetching Taipei DOT's live YouBike 2.0 open API directly from your browser and update card TPE-06 in real time.",
-      btnFetchYoubike: "🚲 Live Fetch Taipei YouBike 2.0 API",
-      youbikeFetching: "Fetching live JSON from Taipei DOT YouBike 2.0 endpoint...",
-      youbikeUpdated: "Verified live! Updated Taipei card TPE-06.",
       footerLeft: "CivicLedger v2.2 · Open-Source Static JSON Civic Audit",
       ngoTooltip: "Civic advocacy NGO (context only; does not change quantitative score)",
       municipalPrefix: "[City] ",
@@ -261,7 +236,6 @@
     meta: null,
     summary: null,
     cityCache: new Map(),
-    liveYoubikeOverride: null,
   };
 
   const $ = (id) => document.getElementById(id);
@@ -327,23 +301,8 @@
   async function loadCity(cityId) {
     if (state.cityCache.has(cityId)) return state.cityCache.get(cityId);
     const cityData = await fetchJson(`./data/cities/${encodeURIComponent(cityId)}.json`);
-    if (cityId === "tpe" && state.liveYoubikeOverride) {
-      applyYoubikeToCity(cityData, state.liveYoubikeOverride);
-    }
     state.cityCache.set(cityId, cityData);
     return cityData;
-  }
-
-  function applyYoubikeToCity(cityData, override) {
-    const item = cityData?.term1?.find((p) => p.id === "TPE-06");
-    if (!item) return;
-    item.live_metric = {
-      label_zh: "YouBike 2.0 即時驗證",
-      label_en: "YouBike 2.0 Live Verified",
-      value_zh: override.value_zh,
-      value_en: override.value_en,
-      updated_at: override.updated_at,
-    };
   }
 
   /* ---------- UI Static Strings ---------- */
@@ -353,7 +312,6 @@
     $("brand-title").textContent = dict.brandTitle;
     $("brand-subtitle").textContent = dict.brandSubtitle;
     $("global-search").placeholder = dict.searchPlaceholder;
-    $("btn-modal").textContent = dict.btnModal;
     $("btn-lang").textContent = dict.btnLang;
     $("btn-theme").textContent = state.theme === "dark" ? "☀️" : "🌙";
     $("transition-pill").textContent = pick(state.meta?.transition_label, "");
@@ -364,12 +322,6 @@
     $("compare-title").textContent = dict.compareTitle;
     $("compare-subtitle").textContent = dict.compareSubtitle;
     $("why-negative-box").innerHTML = dict.whyNegativeHtml;
-    $("modal-heading").textContent = dict.modalHeading;
-    $("mtab-arch-btn").textContent = dict.mtabArch;
-    $("mtab-live-btn").textContent = dict.mtabLive;
-    $("arch-intro").textContent = dict.archIntro;
-    $("live-intro").textContent = dict.liveIntro;
-    $("btn-fetch-youbike").textContent = dict.btnFetchYoubike;
     $("footer-left").textContent = dict.footerLeft;
     if ($("footer-attrib")) $("footer-attrib").textContent = dict.footerAttrib;
     if ($("btn-footer-info")) $("btn-footer-info").textContent = dict.footerInfoBtn;
@@ -1078,67 +1030,7 @@
     el.textContent = msg;
     el.classList.remove("hidden");
   }
-
-  /* ---------- Modal & Live YouBike Fetch ---------- */
-  function openModal() {
-    $("scraper-modal").classList.remove("hidden");
-    const info = {
-      version: state.meta?.version,
-      updated_at: state.meta?.updated_at,
-      exported_at: state.summary?.exported_at,
-      loaded_cities_in_memory: Array.from(state.cityCache.keys()),
-      architecture: "Linux SQLite -> split public/data/cities/*.json -> Cloudflare Pages",
-    };
-    $("live-meta-info").textContent = JSON.stringify(info, null, 2);
-  }
-
-  function closeModal() {
-    $("scraper-modal").classList.add("hidden");
-  }
-
-  async function handleLiveYoubikeFetch() {
-    const out = $("youbike-status");
-    const btn = $("btn-fetch-youbike");
-    btn.disabled = true;
-    out.textContent = t().youbikeFetching;
-
-    try {
-      const res = await fetch(YOUBIKE_API, { cache: "no-store" });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const stations = await res.json();
-      if (!Array.isArray(stations)) throw new Error("Unexpected payload");
-
-      const totalStations = stations.length;
-      const totalBikes = stations.reduce(
-        (sum, s) => sum + Number(s.available_rent_bikes ?? s.sbi ?? 0),
-        0
-      );
-      const stamp = new Date().toISOString().replace("T", " ").slice(0, 19) + " UTC";
-
-      state.liveYoubikeOverride = {
-        value_zh: `${totalStations.toLocaleString()} 站 / ${totalBikes.toLocaleString()} 台可借`,
-        value_en: `${totalStations.toLocaleString()} stations / ${totalBikes.toLocaleString()} bikes ready`,
-        updated_at: stamp,
-      };
-
-      const tpe = await loadCity("tpe");
-      applyYoubikeToCity(tpe, state.liveYoubikeOverride);
-
-      out.textContent =
-        `${t().youbikeUpdated}\n` +
-        `Stations: ${totalStations.toLocaleString()} | Available Bikes: ${totalBikes.toLocaleString()}\n` +
-        `Timestamp: ${stamp}`;
-
-      if (state.activeView === "tpe") {
-        renderCityCards(tpe);
-      }
-    } catch (err) {
-      out.textContent = `Fetch failed: ${err.message}`;
-    } finally {
-      btn.disabled = false;
-    }
-  }
-
+  
   /* ---------- Event Wiring ---------- */
   function bindEvents() {
     $("city-bar").addEventListener("click", (e) => {
@@ -1214,28 +1106,6 @@
       if (state.activeView === "map") render();
       else syncStaticLabels();
     });
-
-    $("btn-modal").addEventListener("click", openModal);
-    $("btn-close-modal").addEventListener("click", closeModal);
-    $("scraper-modal").addEventListener("click", (e) => {
-      if (e.target === $("scraper-modal")) closeModal();
-    });
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeModal();
-    });
-
-    $("modal-tabs").addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-mtab]");
-      if (!btn) return;
-      const target = btn.dataset.mtab;
-      document.querySelectorAll(".modal-tab").forEach((el) => {
-        el.classList.toggle("active", el.dataset.mtab === target);
-      });
-      $("modal-tab-arch").classList.toggle("hidden", target !== "arch");
-      $("modal-tab-live").classList.toggle("hidden", target !== "live");
-    });
-
-    $("btn-fetch-youbike").addEventListener("click", handleLiveYoubikeFetch);
 
     document.querySelector(".brand-group")?.addEventListener("click", () => { state.activeView = "map"; render(); });
 
