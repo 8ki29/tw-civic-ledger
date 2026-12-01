@@ -12,9 +12,8 @@
       searchPlaceholder: "搜尋政見、鮮奶、砍樹、社宅...",
       btnModal: "📡 爬蟲架構 & 即時測試",
       btnLang: "EN",
-      activeView: "map",
-      mapColorMode: "completion",
-      mapHoverId: null,
+      mapTab: "全臺地圖",
+      mapSub: "2.5D 縣市選擇",
       compareTab: "六都比較",
       compareSub: "社宅排行對帳",
       loading: "正在讀取公開對帳資料...",
@@ -129,9 +128,8 @@
       searchPlaceholder: "Search pledges, milk, trees, housing...",
       btnModal: "📡 Scraper & Live API",
       btnLang: "繁中",
-      activeView: "map",
-      mapColorMode: "completion",
-      mapHoverId: null,
+      mapTab: "TW Map",
+      mapSub: "2.5D Selector",
       compareTab: "6-City Rank",
       compareSub: "Housing Audit",
       loading: "Loading open civic ledger data...",
@@ -246,7 +244,9 @@
   const state = {
     lang: "zh",
     theme: "light",
-    activeView: "tpe",
+    activeView: "map",
+    mapColorMode: "completion",
+    mapHoverId: null,
     activeSubTab: "term1",
     activeCategory: "all",
     includeBonus: false,
@@ -417,7 +417,7 @@
         <span class="city-pill-sub">${escapeHtml(dict.mapSub)}</span>
       </button>
     `;
-    bar.innerHTML = cityHtml + compareHtml;
+    bar.innerHTML = mapHtml + cityHtml + compareHtml;
   }
 
   /* ---------- City Hero ---------- */
@@ -1183,7 +1183,8 @@
     $("btn-theme").addEventListener("click", () => {
       state.theme = state.theme === "light" ? "dark" : "light";
       document.documentElement.setAttribute("data-theme", state.theme);
-      syncStaticLabels();
+      if (state.activeView === "map") render();
+      else syncStaticLabels();
     });
 
     $("btn-modal").addEventListener("click", openModal);
