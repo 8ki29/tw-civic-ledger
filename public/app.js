@@ -121,9 +121,8 @@
       footerLeft: "政見對帳單 CivicLedger v2.2 · 純靜態 JSON 開源公民對帳工具",
       ngoTooltip: "民間倡議團體資料（可能帶倡議立場，僅供脈絡參考，不影響量化分數）",
       municipalPrefix: "[市府] ",
-      footerAttrib: "Open data attributed under Taiwan OGDL 1.0 (MOENV, MOI, CEC, NAO & Municipal DOTs). Source agencies bear no liability for this site.",
-      footerLegalBtn: "⚖️ Legal & Open Data",
-      footerContactBtn: "✉️ Contact / Takedown / Suggest",
+      footerAttrib: "開放資料依《政府資料開放授權條款-第1版》引用自環境部、內政部、中選會、審計部及各市府，各機關不對本站整理負連帶責任。",
+      footerInfoBtn: "⚖️ 免責・資料授權與聯絡",
     },
     en: {
       brandTitle: "CivicLedger",
@@ -242,8 +241,7 @@
       ngoTooltip: "Civic advocacy NGO (context only; does not change quantitative score)",
       municipalPrefix: "[City] ",
       footerAttrib: "Open data attributed under Taiwan OGDL 1.0 (MOENV, MOI, CEC, NAO & Municipal DOTs). Source agencies bear no liability for this site.",
-      footerLegalBtn: "⚖️ Legal & Open Data",
-      footerContactBtn: "✉️ Contact / Takedown / Suggest",
+      footerInfoBtn: "⚖️ Legal, Data & Contact",
     },
   };
 
@@ -374,8 +372,7 @@
     $("btn-fetch-youbike").textContent = dict.btnFetchYoubike;
     $("footer-left").textContent = dict.footerLeft;
     if ($("footer-attrib")) $("footer-attrib").textContent = dict.footerAttrib;
-    if ($("btn-footer-legal")) $("btn-footer-legal").textContent = dict.footerLegalBtn;
-    if ($("btn-footer-contact")) $("btn-footer-contact").textContent = dict.footerContactBtn;
+    if ($("btn-footer-info")) $("btn-footer-info").textContent = dict.footerInfoBtn;
   }
 
   /* ---------- 7-Column City Switcher Bar (No Vote %, Never Clips Kaohsiung) ---------- */
@@ -1001,6 +998,7 @@
   if (state.activeView === "map") {
     cityEl.classList.add("hidden");
     cmpEl.classList.add("hidden");
+    infoEl.classList.add("hidden");
     mapEl.classList.remove("hidden");
     if (window.CivicMapView) {
       window.CivicMapView.render({
@@ -1243,15 +1241,8 @@
 
     document.querySelectorAll("[data-open-info]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const focus = btn.dataset.openInfo;
         state.activeView = "info";
-        render().then(() => {
-          if (focus === "contact") {
-            $("info-contact-anchor")?.scrollIntoView({ behavior: "smooth" });
-          } else {
-            window.scrollTo({ top: 0, behavior: "smooth" });
-          }
-        });
+        render().then(() => window.scrollTo({ top: 0, behavior: "smooth" }));
       });
     });
   }
