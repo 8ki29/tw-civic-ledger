@@ -458,8 +458,8 @@
       "live_metric": {
         "label_zh": "YouBike 2.0 每日自動驗證",
         "label_en": "YouBike 2.0 Daily Verified",
-        "value_zh": "1,829 站 / 15,987 台可借",
-        "value_en": "1,829 stations / 15,987 bikes ready",
+        "value_zh": "1,829 站 / 18,149 台可借",
+        "value_en": "1,829 stations / 18,149 bikes ready",
         "updated_at": "2026-12-08"
       },
       "excerpt": {
