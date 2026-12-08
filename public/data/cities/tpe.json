@@ -458,9 +458,9 @@
       "live_metric": {
         "label_zh": "YouBike 2.0 每日自動驗證",
         "label_en": "YouBike 2.0 Daily Verified",
-        "value_zh": "1,829 站 / 18,427 台可借",
-        "value_en": "1,829 stations / 18,427 bikes ready",
-        "updated_at": "2026-12-07"
+        "value_zh": "1,829 站 / 15,987 台可借",
+        "value_en": "1,829 stations / 15,987 bikes ready",
+        "updated_at": "2026-12-08"
       },
       "excerpt": {
         "zh": "恢復臺北市 YouBike 前 30 分鐘免費騎乘，並擴充車輛與站點數量，提升綠運輸占比。",
