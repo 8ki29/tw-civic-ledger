@@ -641,8 +641,8 @@
       "live_metric": {
         "label_zh": "環境部臺中 6 測站即時空品",
         "label_en": "MOENV Taichung (6 Stations)",
-        "value_zh": "AQI 均值 48.0 / PM2.5 均值 9.8 μg/m³",
-        "value_en": "Avg AQI 48.0 / PM2.5 avg 9.8 μg/m³",
+        "value_zh": "AQI 均值 34.5 / PM2.5 均值 7.8 μg/m³",
+        "value_en": "Avg AQI 34.5 / PM2.5 avg 7.8 μg/m³",
         "updated_at": "2026-12-17"
       }
     },
@@ -719,8 +719,8 @@
       "live_metric": {
         "label_zh": "YouBike 2.0 官方端點每日驗證",
         "label_en": "YouBike 2.0 Official Feed Verified",
-        "value_zh": "1,843 營運站 / 11,694 台可借（共 39,430 車柱）",
-        "value_en": "1,843 active stations / 11,694 bikes (39,430 docks)",
+        "value_zh": "1,843 營運站 / 11,343 台可借（共 39,430 車柱）",
+        "value_en": "1,843 active stations / 11,343 bikes (39,430 docks)",
         "updated_at": "2026-12-17"
       },
       "excerpt": {
