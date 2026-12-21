@@ -641,9 +641,9 @@
       "live_metric": {
         "label_zh": "環境部臺中 6 測站即時空品",
         "label_en": "MOENV Taichung (6 Stations)",
-        "value_zh": "AQI 均值 41.3 / PM2.5 均值 12.8 μg/m³",
-        "value_en": "Avg AQI 41.3 / PM2.5 avg 12.8 μg/m³",
-        "updated_at": "2026-12-20"
+        "value_zh": "AQI 均值 54.5 / PM2.5 均值 15.2 μg/m³",
+        "value_en": "Avg AQI 54.5 / PM2.5 avg 15.2 μg/m³",
+        "updated_at": "2026-12-21"
       }
     },
     {
@@ -719,9 +719,9 @@
       "live_metric": {
         "label_zh": "YouBike 2.0 官方端點每日驗證",
         "label_en": "YouBike 2.0 Official Feed Verified",
-        "value_zh": "1,843 營運站 / 11,444 台可借（共 39,430 車柱）",
-        "value_en": "1,843 active stations / 11,444 bikes (39,430 docks)",
-        "updated_at": "2026-12-20"
+        "value_zh": "1,842 營運站 / 10,878 台可借（共 39,415 車柱）",
+        "value_en": "1,842 active stations / 10,878 bikes (39,415 docks)",
+        "updated_at": "2026-12-21"
       },
       "excerpt": {
         "zh": "推動 iBike 升級 YouBike 2.0 與電輔車 2.0E，朝全市各里普遍設站目標邁進，強化捷運與公車最後一哩路接駁。",
